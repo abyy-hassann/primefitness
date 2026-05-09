@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <style>
+       * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+         .navbar-expand-lg{
+            top: 0;
+            position: sticky;
+            z-index: 1000;
+        }
+        .nav-link :hover{
+        color: darkcyan;
+       }
+       .text1{
+        font-size: 20px;
+       }
+       /* <cards> */
+        .card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        #fticon{
+          font-size: 30px;
+        }
+        #fticon1{
+          font-size: 20px;
+        }
+        #tmf{
+          color: darkcyan;
+          font-family: "Bebas Neue", serif;
+        }
+        
+        /* Animation styles */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes fadeInLeft {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        
+        @keyframes fadeInRight {
+            from { opacity: 0; transform: translateX(50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease forwards;
+        }
+        
+        .fade-in-left {
+            animation: fadeInLeft 1s ease forwards;
+        }
+        
+        .fade-in-right {
+            animation: fadeInRight 1s ease forwards;
+        }
+        
+        .animate-on-scroll {
+            opacity: 0;
+            transition: opacity 0.8s ease, transform 0.8s ease;
+            transform: translateY(20px);
+        }
+        
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-----navbar---->
+     <!-----navbar---->
+     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid bg-dark">
+        
+        <a class="navbar-brand" href="home.html">
+          <img src="img/logo.jpg.png" alt="" width="300" height="50" class="d-inline-block align-text-top">
+          
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div style="color: darkcyan; margin-left: 250px;" class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+            <li class="nav-item "  >
+              <a class="nav-link " aria-current="page" href="home.html"><b>Home</b></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " aria-current="page" href="about.html"><b>About us</b></a>
+            </li>
+            
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" style=" border-radius: 13%;">
+               <b> Categories </b>
+              </a>
+              <ul class="dropdown-menu " aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="cycling.html">Cycling</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="swimming.html">Swimming</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="sports & fitness .html">Sports & Fitness</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="group.exercise.html">Group Exercise</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="membership.html">Membership</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="saloonandspa.html">Saloon & Spa</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " aria-current="page" href="prime.gallery.html"><b>Gallery</b></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " aria-current="page" href="faq.html"><b>FAQ's</b></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " aria-current="page" href="pricing.html"><b>Prime</b></a>
+            </li>
+            
+          </ul>
+        </div>
+      </div>
+    </nav>
+    
+      <!-----navbarend--->
+
+<!-- <aboutus heading> -->
+    
+    <div class="container">
+      <div class="row">
+        <h1 style="text-align: center; color: darkcyan;" class="text-lg fade-in">Mission Statement</h1>
+    <hr>
+        <div class="col-8">
+          <p class="text1 fade-in-left" style="animation-delay: 0.3s;">Our mission is to empower individuals to achieve their full potential through personalized fitness journeys. We are committed to creating a welcoming, supportive environment where every person, regardless of their fitness level, can pursue health, strength, and well-being. By offering expert guidance, diverse training programs, and state-of-the-art equipment, we aim to inspire confidence, foster resilience, and help our members lead healthier, more active lives.</p>
+        </div>
+        <div class="col-4 ">
+          <img src="https://images.unsplash.com/photo-1519859660545-3dea8ddf683c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Z3ltJTIwZ29sZXN8ZW58MHx8MHx8fDA%3D" alt="" width="100%" height="200px" class="fade-in-right" style="animation-delay: 0.5s;">
+        </div>
+      </div>
+    </div>
+    <br>
+    <br>
+    
+    
+    <div class="container">
+      <div class="row">
+        <h1 style="text-align: center; color: darkcyan;" class="text-lg animate-on-scroll">Company history</h1>
+    <hr>
+    <div class="col-4">
+      <img src="https://plus.unsplash.com/premium_photo-1670505060574-b08479270d1b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8b2xkZXN0JTIwd29ya291dCUyMHBob3RvfGVufDB8fDB8fHww" alt="" width="100%" height="200px" class="animate-on-scroll">
+    </div>
+    <div class="col-8">
+      <p class="text1 animate-on-scroll">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo ex quia perferendis tempore quas quos laboriosam, quibusdam qui optio, vel nihil, magni blanditiis temporibus aut atque facilis asperiores sint harum id eaque quod. Vitae autem, soluta sit ullam expedita placeat repudiandae perspiciatis odit minus! Mollitia in officiis iusto accusamus optio?</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="container">
+  <div class="row">
+    <h1 style="text-align: center; color: darkcyan;" class="text-lg mt-5 animate-on-scroll">Our Facilities</h1>
+<hr>
+    <div class="col-8">
+      <p class="text1 animate-on-scroll">Our state-of-the-art facilities are designed to provide a comfortable and supportive environment for our members to achieve their fitness goals. Our spacious gym is equipped with the latest cardio and strength training equipment, while our group fitness studios offer a variety of classes and workshops. Additionally, our facilities include clean and modern locker rooms, showers, and amenities such as towel service and complimentary Wi-Fi. We strive to create a welcoming and motivating atmosphere that helps our members feel inspired to reach their full potential</p>
+    </div>
+    <div class="col-4">
+      <img src="https://media.istockphoto.com/id/1313288631/photo/inside-of-empty-modern-gym.jpg?s=612x612&w=0&k=20&c=dy2TZs84vPjRUtXBxQGRMqt4EqVJMrY392GoJlLvTuw=" alt="" width="100%" height="200px" class="animate-on-scroll">
+    </div>
+  </div>
+</div>
+<br>
+<br>
+
+
+<div class="container">
+  <div class="row">
+    <h1 style="text-align: center; color: darkcyan;" class="text-lg animate-on-scroll">Why Choose Us</h1>
+<hr>
+<div class="col-4">
+  <img src="https://media.istockphoto.com/id/2067024931/photo/portrait-of-successful-businessman.jpg?s=612x612&w=0&k=20&c=AlKFI7O-E8F2nc4dQ_t3bJhEPz_eXpQJJLLtSAJ0tUw=" alt="" width="100%" height="200px" class="animate-on-scroll">
+</div>
+<div class="col-8">
+  <p class="text1 animate-on-scroll">Choose us for a fitness experience that goes beyond just a gym membership. Our expert trainers, state-of-the-art equipment, and supportive community come together to help you achieve your goals and transform your life. With personalized attention, flexible membership options, and a commitment to excellence, we provide a unique and effective approach to fitness that sets us apart from the rest. Join us today and discover a healthier, happier you!</p>
+</div>
+</div>
+</div>
+<!-- <aboutus heading end> -->
+<!---teammember-->
+
+<div class="container mt-5">
+  <div class="row">
+    <h1 style="text-align: center; color: darkcyan;" class="text-lg">Team Member</h1>
+    <hr>
+      <!-- Team Member Card 1 -->
+      <div class="col-md-4 mb-4 ">
+          <div class="card" style="width: 18rem;">
+              <img src="img/hassan.jpg" class="card-img-top" alt="Team Member Image">
+              <div class="card-body">
+                  <h5 class="card-title">ABDUL HASSAN</h5>
+                  
+              </div>
+          </div>
+      </div>
+      
+      <!-- Team Member Card 2 -->
+      <div class="col-md-4 mb-4">
+          <div class="card" style="width: 18rem;">
+              <img src="img/hunzala.png" class="card-img-top" alt="Team Member Image">
+              <div class="card-body">
+                  <h5 class="card-title">MUHAMMAD HUNZLA</h5>
+                 
+              </div>
+          </div>
+      </div>
+      
+      <!-- Team Member Card 3 -->
+      <div class="col-md-4 mb-4">
+          <div class="card" style="width: 18rem;">
+              <img src="img/uzair.jpg" class="card-img-top" alt="Team Member Image">
+              <div class="card-body">
+                  <h5 class="card-title">UZAIR JADOON</h5>
+                 
+              </div>
+          </div>
+      </div>
+  </div>
+
+  <div class="row">
+      <!-- Team Member Card 4 -->
+      <div class="col-md-4 mb-4">
+          <div class="card" style="width: 18rem;">
+              <img src="img/MAZAHIR.jpg" class="card-img-top" alt="Team Member Image">
+              <div class="card-body">
+                  <h5 class="card-title">MAZAHIR HUSAIN</h5>
+                  
+              </div>
+          </div>
+      </div>
+      
+      <!-- Team Member Card 5 -->
+      <div class="col-md-4 mb-4">
+          <div class="card" style="width: 18rem;">
+              <img src="img/mlik.jpg" class="card-img-top" alt="Team Member Image">
+              <div class="card-body">
+                  <h5 class="card-title">IJAZ MALIK</h5>
+                 
+              </div>
+          </div>
+      </div>
+      
+      <!-- Team Member Card 6 -->
+      <div class="col-md-4 mb-4">
+          <div class="card" style="width: 18rem;">
+              <img src="img/zakriaaa.jpg" class="card-img-top" alt="Team Member Image">
+              <div class="card-body">
+                  <h5 class="card-title"> MUHAMMAD ZAKRIA</h5>
+                  
+              </div>
+          </div>
+      </div>
+  </div>
+</div>
+
+
+      
+<!-- Footer -->
+<footer class="text-center text-lg-start bg-body-tertiary text-muted bg-light mt-3">
+  <!-- Section: Social media -->
+  <section class="d-flex justify-content-center  p-3 border-bottom">
+    
+    <!-- Left -->
+
+    <!-- Right -->
+    <div>
+      <a href="https://www.facebook.com/" class="me-4 text-reset">
+        <i class="fab fa-facebook-f" id="fticon"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-twitter" id="fticon"></i>
+      </a>
+      <a href="https://www.google.com/" class="me-4 text-reset">
+        <i class="fab fa-google" id="fticon"></i>
+      </a>
+      <a href="https://www.instagram.com/" class="me-4 text-reset">
+        <i class="fab fa-instagram" id="fticon"></i>
+      </a>
+      <a href="https://pk.linkedin.com/" class="me-4 text-reset">
+        <i class="fab fa-linkedin" id="fticon"></i>
+      </a>
+      
+    </div>
+      <!-- Right -->
+    </section>
+    <!-- Section: Social media -->
+  
+    <!-- Section: Links  -->
+    <section class="">
+      <div class="container text-center text-md-start mt-5">
+        <!-- Grid row -->
+        <div class="row mt-3">
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!-- Content -->
+            <h4 class="text-uppercase fw-bold mb-4">
+              <i class="fas fa-gem me-3" id="fticon"></i>PRIME FITNESS
+            </h4>
+            <p> 
+              Unlock your potential at PRIME Fitness! Expert trainers, state-of-the-art equipment, and dynamic group classes create an unparalleled fitness experience. Join now and discover a stronger, healthier and happier you!
+            </p>
+          </div>
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!---map--> 
+                <iframe class="googlemap " src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d115805.00247873012!2d67.02326233204872!3d24.901176620098063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1saptech!5e0!3m2!1sen!2s!4v1740496190732!5m2!1sen!2s sty"   width="auto" height="220px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+  
+  
+          <!-- Grid column -->
+          <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+            <p><i class="fas fa-home me-3" id="fticon1"></i> Pakistan, shahrah-e-faisal, Karachi</p>
+            <p>
+              <i class="fas fa-envelope me-3" id="fticon1"></i>
+              <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f4a4869d9991929d809a918787b49399959d98da979b99">[email&#160;protected]</a>
+            </p>
+            <p><i class="fas fa-phone me-3" id="fticon1"></i> +92 321 4365879</p>
+            <p><i class="fas fa-print me-3" id="fticon1"></i> +92 398 7654329</p>
+          </div>
+          <!-- Grid column -->
+        </div>
+        <!-- Grid row -->
+      </div>
+    </section>
+    <!-- Section: Links  -->
+  
+    <!-- Copyright -->
+    <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+      © 2025 Copyright:
+      <a class="text-reset fw-bold" href="https://mdbootstrap.com/">PrimeFitness All right reserved.</a>
+    </div>
+    <!-- Copyright -->
+  </footer>
+  <!-- Footer -->
+    
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <!-- Animation script for scroll animations -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        const animateElements = document.querySelectorAll('.animate-on-scroll');
+        
+        function checkScroll() {
+          animateElements.forEach(element => {
+            const elementTop = element.getBoundingClientRect().top;
+            const elementVisible = 150;
+            
+            if (elementTop < window.innerHeight - elementVisible) {
+              element.classList.add('visible');
+            }
+          });
+        }
+        
+        // Run on load
+        checkScroll();
+        
+        // Run on scroll
+        window.addEventListener('scroll', checkScroll);
+      });
+    </script>
+</body>
+</html>

@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" /><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <title>Document</title>
+    <style>
+       * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+        .navbar-expand-lg ::before{
+    scroll-behavior: smooth;
+  }
+  .navbar-expand-lg{
+           top: 0;
+           position: sticky;
+           z-index: 1000;
+       }
+       .nav-link :hover{
+        color: darkcyan;
+       }
+  h1 span{
+    color: darkcyan;
+     
+  }
+
+  ul a {
+    color: black;
+  }
+  .nav-link :hover{
+        color: darkcyan;
+       }
+       
+       body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .schedule {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            padding: 20px;
+            
+        }
+        .day {
+            background-color:rgb(248, 62, 62);
+            color: white;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            width: auto;
+          }
+        .slot {
+            background-color: #f2f2f2;
+            padding: 15px;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+        h5 span{
+          color: gray;
+        }
+
+        a{
+          text-decoration: none;
+        }
+        a:hover{
+          color: darkcyan;
+        }
+        .card:hover{
+          background: #F8F9FA;
+          box-shadow: #F8F9FA 1px 1px 1px;
+        }
+        .carousel-item img{
+          filter: blur(5px);
+        }
+        .carousel-item a{
+        text-decoration: none;
+        color: black;
+        font-size: xx-large; 
+        
+    }
+    a:hover{
+        color: darkcyan;
+    }
+    #fticon{
+          font-size: 30px;
+        }
+        #fticon1{
+          font-size: 20px;
+        }
+        
+        
+    
+    </style>
+</head>
+<body>
+<!--navbar-->   
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid bg-dark">
+    
+    <a class="navbar-brand" href="home.html">
+      <img src="img/logo.jpg.png" alt="" width="300" height="50" class="d-inline-block align-text-top">
+      
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div style="color: darkcyan; margin-left: 250px;" class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+        <li class="nav-item "  >
+          <a class="nav-link " aria-current="page" href="home.html"><b>Home</b></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="about.html"><b>About us</b></a>
+        </li>
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" style=" border-radius: 13%;">
+           <b> Categories </b>
+          </a>
+          <ul class="dropdown-menu " aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="cycling.html">Cycling</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="swimming.html">Swimming</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="sports & fitness .html">Sports & Fitness</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="group.exercise.html">Group Exercise</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#membership">Membership</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="saloonandspa.html">Saloon & Spa</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="prime.gallery.html"><b>Gallery</b></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="faq.html"><b>FAQ's</b></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="faq.html"><b>Prime</b></a>
+        </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+          
+<!---navbarend--> 
+<!--slider-->
+
+<div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://media.istockphoto.com/id/1776174221/photo/august-2024-white-table-calendar-on-wooden-background-calendar-concept.jpg?s=612x612&w=0&k=20&c=Njhiuck1UVXZzL6jfnzqEhY2CC_uFoMUs-aT4GBPtlY=" class="d-block w-100" height="400px" alt="...">
+      <div style="color: black; margin : 0 0 5% ;" class="carousel-caption d-none d-md-block">
+          <a href="home.html">Home</a> / <a href="#">Schedule</a>
+          
+          
+          <h5 style=" font-size: x-large;"><b>Time Management for the Elite</b></h5>
+          <h6>Prioritize Your Time, Elevate Your Lifestyle</h6>
+          
+           
+        </div>
+    </div>
+    
+  </div>
+</div>
+
+  
+
+<!--sliderend-->
+
+<div class="row" >
+    <h1 style="color: darkcyan; text-align: center;" class="text-lg my-5 " >Flexible schedule</h1>
+  <div class="col-sm-12 ">
+    <div class="card bg-dark">
+      <div class="card-body">
+        <div class="schedule ">
+          
+            <div class="day">Monday</div>
+            <div class="slot">Yoga</div>
+            <div class="slot">Strength Training</div>
+            <div class="slot">HIIT</div>
+    
+            <div class="day">Tuesday</div>
+            <div class="slot">CrossFit</div>
+            <div class="slot">Bodyweight</div>
+            <div class="slot">Weightlifting</div>
+    
+            <div class="day">Wednesday</div>
+            <div class="slot">HIIT</div>
+            <div class="slot">Cardio</div>
+            <div class="slot">Strength Training</div>
+    
+            <div class="day">Thursday</div>
+            <div class="slot">Yoga</div>
+            <div class="slot">Calisthenics</div>
+            <div class="slot">Weightlifting</div>
+    
+            <div class="day">Friday</div>
+            <div class="slot">CrossFit</div>
+            <div class="slot">Strength</div>
+            <div class="slot">HIIT</div>
+    
+            <div class="day">Saturday</div>
+            <div class="slot">Bodyweight</div>
+            <div class="slot">Cardio</div>
+            <div class="slot">Weightlifting</div>
+    
+            <div class="day">Sunday</div>
+            <div class="slot" style="grid-column: span 3;">Rest Day</div>
+        </div>
+     
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--card-->
+<div class="row">
+  <div class="col-sm-6">
+    <div style="border-radius: 15%; margin-top: 10%;" class="card">
+      <div class="card-body">
+        <h5 class="card-title">Gym Timimgs <span>(Open Hour's)</span></h5>
+        <p class="card-text">
+          <ul style="list-style-type: none ;">
+            <li>24/7 Gym Access</li>
+            <a  href="#"> Morning </a><a href="#"> Afternoon</a><a href="#"> Evening </a>
+            <li><a href="#">Costom Training Plans</a></li>
+          </ul>
+        </p>
+        
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6">
+    <div style="border-radius: 15%; margin-top: 10%; " class="card">
+      <div  class="card-body ">
+        <h5 class="card-title">Benefits of a Flexible Gym Schedule</h5>
+        <p class="card-text">
+          <ul style="list-style-type: none;">
+            <li>Workout at your convenience</li>
+            <li>No fixed time commitment</li>
+            <li>More motivation & consistency</li>
+          </ul>
+        </p>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<div id="membership" class="membership" >
+  <h1 style="color: darkcyan; margin-top: 5%;"> Premium Membership </h1>
+  <div class="container-fluid my-5" >
+      <div class="row ">
+          <div class="col-sm-4">
+              <div  style="border-radius: 20%; " class="card">
+                <div class="card-body">
+                  <h3>Basic</h3>
+                  <h5 style="color: darkcyan;" class="card-title"> $49 </h5>
+                  <ul style="list-style-type: none;" class="card-text">
+                      <li>Access to Gym.</li>
+                      <li>Workout Equipment.</li>
+                      <li>Group Fitness Classes.</li>
+                      <li>Personal Training.</li>
+                      <li>Group Fitness classes.</li>
+                      <li>Locker Room facilities. </li>
+                      <li> Progress Tracking</li>
+                  </ul>
+                  <!-- <p class="card-text">. Access to Gym</p> -->
+                  <a href="membership.html" style="border-radius: 20%; " class="btn  btn-light">-more-</a>
+                </div>
+              </div>
+            </div>    
+            <div class="col-sm-4">
+              <div  style="border-radius: 20%; " class="card">
+                <div class="card-body">
+                  <h3 >Pro</h3>
+                  <h5 style="color: darkcyan;" class="card-title"> $89</h5>
+                  <ul style="list-style-type: none;" class="card-text">
+                      <li>Facilities and Services.
+                      </li>
+                      <li>Additional Benefits.
+                      </li>
+                      <li>Pro-Exclusive Benefits.
+                      </li>
+                      <li> Priority Access to New
+                           Equipment and Facilities.</li>
+                      <li> Complimentary Access to Pro-Only Classes.</li>
+                      <li>Locker Room facilities. </li>
+
+                  </ul>
+                  <!-- <p class="card-text">. Access to Gym</p> -->
+                  <a href="membership.html" style="border-radius: 20%; " class="btn btn-light">-more-</a>
+                </div>
+              </div>
+            </div>    
+            <div class="col-sm-4">
+              <div  style="border-radius: 20%; " class="card">
+                <div class="card-body">
+                  <h3>Elite</h3>
+                  <h5 style="color: darkcyan;" class="card-title"> $129</h5>
+                  <ul style="list-style-type: none;" class="card-text">
+                      <li>Personal Training.</li>
+                      <li>Additional Benefits.
+                      </li>
+                      <li>Regular Progress Photos.</li>
+                      <li>Priority Access to New Equipment and Facilities.</li>
+                      <li>Personalized Nutrition Planning.</li>
+                      <li>Massage Therapy Sessions.</li>
+                      <li>Access to Elite-Only Lounge.</li>
+                  </ul>
+                  <!-- <p class="card-text">. Access to Gym</p> -->
+                  <a href="membership.html" style="border-radius: 20%; " class="btn btn-light">-more-</a>
+                </div>
+              </div>
+            </div>    
+        </div>
+    </div>
+
+</div>
+
+
+      
+ <!-- Footer -->
+<footer class="text-center text-lg-start bg-body-tertiary text-muted bg-light mt-3">
+  <!-- Section: Social media -->
+  <section class="d-flex justify-content-center  p-3 border-bottom">
+    
+    <!-- Left -->
+
+    <!-- Right -->
+    <div>
+      <a href="https://www.facebook.com/" class="me-4 text-reset">
+        <i class="fab fa-facebook-f" id="fticon"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-twitter" id="fticon"></i>
+      </a>
+      <a href="https://www.google.co.uk/" class="me-4 text-reset">
+        <i class="fab fa-google" id="fticon"></i>
+      </a>
+      <a href="https://www.instagram.com/" class="me-4 text-reset">
+        <i class="fab fa-instagram" id="fticon"></i>
+      </a>
+      <a href="https://pk.linkedin.com/" class="me-4 text-reset">
+        <i class="fab fa-linkedin" id="fticon"></i>
+      </a>
+      
+    </div>
+      <!-- Right -->
+    </section>
+    <!-- Section: Social media -->
+  
+    <!-- Section: Links  -->
+    <section class="">
+      <div class="container text-center text-md-start mt-5">
+        <!-- Grid row -->
+        <div class="row mt-3">
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!-- Content -->
+            <h4 class="text-uppercase fw-bold mb-4">
+              <i class="fas fa-gem me-3" id="fticon"></i>PRIME FITNESS
+            </h4>
+            <p> 
+              Unlock your potential at PRIME Fitness! Expert trainers, state-of-the-art equipment, and dynamic group classes create an unparalleled fitness experience. Join now and discover a stronger, healthier and happier you!
+            </p>
+          </div>
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!---map--> 
+                <iframe class="googlemap " src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d115805.00247873012!2d67.02326233204872!3d24.901176620098063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1saptech!5e0!3m2!1sen!2s!4v1740496190732!5m2!1sen!2s sty"   width="auto" height="220px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+  
+  
+          <!-- Grid column -->
+          <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+            <p><i class="fas fa-home me-3" id="fticon1"></i> Pakistan, shahrah-e-faisal, Karachi</p>
+            <p>
+              <i class="fas fa-envelope me-3" id="fticon1"></i>
+              Primefitness@gmail.com
+            </p>
+            <p><i class="fas fa-phone me-3" id="fticon1"></i> +92 321 4365879</p>
+            <p><i class="fas fa-print me-3" id="fticon1"></i> +92 398 7654329</p>
+          </div>
+          <!-- Grid column -->
+        </div>
+        <!-- Grid row -->
+      </div>
+    </section>
+    <!-- Section: Links  -->
+  
+    <!-- Copyright -->
+    <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+      © 2025 Copyright:
+      <a class="text-reset fw-bold" href="https://mdbootstrap.com/">PrimeFitness All right reserved.</a>
+    </div>
+    <!-- Copyright -->
+  </footer>
+  <!-- Footer -->
+    
+
+
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</body>
+</html>

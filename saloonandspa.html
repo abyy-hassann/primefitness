@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Saloon & Spa</title>
+    <style>
+       * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+       }
+       .navbar-expand-lg{
+         top: 0;
+         position: sticky;
+         z-index: 1000;
+       }
+       .nav-link:hover{
+        color: darkcyan;
+       }
+       .card-img {
+         width: 100%;
+         height: 200px;
+         object-fit: cover;
+       }
+       #fticon{
+         font-size: 30px;
+       }
+       #fticon1{
+         font-size: 20px;
+       }
+       
+       /* Fade-in animation keyframes */
+       @keyframes fadeIn {
+         from { opacity: 0; }
+         to { opacity: 1; }
+       }
+
+       @keyframes fadeInUp {
+         from {
+           opacity: 0;
+           transform: translateY(30px);
+         }
+         to {
+           opacity: 1;
+           transform: translateY(0);
+         }
+       }
+
+       @keyframes fadeInDown {
+         from {
+           opacity: 0;
+           transform: translateY(-30px);
+         }
+         to {
+           opacity: 1;
+           transform: translateY(0);
+         }
+       }
+
+       @keyframes fadeInLeft {
+         from {
+           opacity: 0;
+           transform: translateX(-30px);
+         }
+         to {
+           opacity: 1;
+           transform: translateX(0);
+         }
+       }
+
+       @keyframes fadeInRight {
+         from {
+           opacity: 0;
+           transform: translateX(30px);
+         }
+         to {
+           opacity: 1;
+           transform: translateX(0);
+         }
+       }
+       
+       /* Apply animations to elements */
+       .navbar {
+         animation: fadeInDown 0.8s ease forwards;
+       }
+       
+       .carousel-item {
+         position: relative;
+       }
+       
+       .carousel-caption {
+         animation: fadeIn 1s ease forwards;
+         animation-delay: 0.5s;
+         opacity: 0;
+       }
+       
+       .carousel-caption h5 {
+         animation: fadeInUp 1s ease forwards;
+         animation-delay: 0.7s;
+         opacity: 0;
+       }
+       
+       .carousel-caption a {
+         animation: fadeInUp 1s ease forwards;
+         animation-delay: 0.9s;
+         opacity: 0;
+         display: inline-block;
+       }
+       
+       h1 {
+         animation: fadeIn 1s ease forwards;
+         animation-delay: 0.3s;
+         opacity: 0;
+       }
+       
+       p {
+         animation: fadeIn 1s ease forwards;
+         animation-delay: 0.5s;
+         opacity: 0;
+       }
+       
+       /* Hidden class for scroll animations */
+       .hidden {
+         opacity: 0;
+       }
+       
+       /* Card animations */
+       .fade-in-card {
+         animation: fadeInUp 0.8s ease forwards;
+       }
+       
+       /* Footer animation */
+       footer {
+         animation: fadeIn 1.2s ease forwards;
+         animation-delay: 0.5s;
+         opacity: 0;
+       }
+    </style>
+</head>
+<body>
+     <!-----navbar---->
+     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid bg-dark">
+        
+        <a class="navbar-brand" href="home.html">
+          <img src="img/logo.jpg.png" alt="" width="300" height="50" class="d-inline-block align-text-top">
+          
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div style="color: darkcyan; margin-left: 250px;" class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+            <li class="nav-item "  >
+              <a class="nav-link " aria-current="page" href="home.html"><b>Home</b></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " aria-current="page" href="about.html"><b>About us</b></a>
+            </li>
+            
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" style=" border-radius: 13%;">
+               <b> Categories </b>
+              </a>
+              <ul class="dropdown-menu " aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="cycling.html">Cycling</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="swimming.html">Swimming</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="sports & fitness .html">Sports & Fitness</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="group.exercise.html">Group Exercise</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="membership.html">Membership</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="saloonandspa.html">Saloon & Spa</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " aria-current="page" href="prime.gallery.html"><b>Gallery</b></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " aria-current="page" href="faq.html"><b>FAQ's</b></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " aria-current="page" href="pricing.html"><b>Prime</b></a>
+            </li>
+            
+          </ul>
+        </div>
+      </div>
+    </nav>
+   
+ <!-----slider-->
+ <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://media.istockphoto.com/id/173226628/photo/lit-candles-and-black-massage-stones-in-zen-spa.webp?a=1&b=1&s=612x612&w=0&k=20&c=M74it9EhugjDktlMBnHo8vY4NIfXf1GBMh8ciIjXMig=" class="d-block w-100" height="400px" alt="...">
+        <div style="color: black; margin : 0 0 11% ;" class="carousel-caption d-none d-md-block">
+            
+            <h5>Relax <span><a href="form.html" style="text-decoration: none ; color: darkcyan;"> Rejuvenate </span></a> Refresh.</h5>
+            <h5 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: x-large;"><b>Where relaxation and rejuvenation come together.</b></h5>
+            <a class="btn btn-light fade-in-up" href="Enquiry.html" style="animation-delay: 0.7s;">Start Your Journey</a>
+            <!-- <button type="button" class="btn btn-light">START YOUR FITNESS GOAL'S</button> -->
+          </div>
+      </div>
+      
+    </div>
+  </div>
+
+
+  <h1 style="text-align: center; color: darkcyan; margin-top: 6%;" class="hidden">Short discription!</h1>
+  <p style="text-align: center; font-size: x-large; margin-bottom: 4%; margin: 2% 2%;" class="hidden"> Relaxing oasis for mind, body, and beauty. Offering rejuvenating treatments and services. State-of-the-art facilities ensuring utmost comfort.
+    Pamper yourself with luxurious therapies and care</p>
+
+  <!----card--->
+
+  <div class="container mt-5">
+    <div class="row">
+        <!-- Card 1 -->
+        <div class="col-12 col-sm-6 col-md-3">
+            <div class="card hidden">
+                <img src="https://plus.unsplash.com/premium_photo-1733342425089-993e73479253?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fE1hc3NhZ2UlMjB0aGVyYXB5JTIwNGslMjBpbWFnZXxlbnwwfHwwfHx8MA%3D%3D" class="card-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Body Massage therapy</h5>
+                    <p class="card-text"> Manipulation of soft body tissues to relax, rejuvenate, and relieve physical tension and stress.</p>
+                   
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-12 col-sm-6 col-md-3">
+            <div class="card hidden">
+                <img src="https://media.istockphoto.com/id/497177536/photo/beautiful-manicure-and-pedicure.webp?a=1&b=1&s=612x612&w=0&k=20&c=6798SZfwPFTS3QjCxXXLMz4yDTcWON2WdeveUAXb6fY=" class="card-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Mani-Pedicure.</h5>
+                    <p class="card-text">fingernails, involving shaping, polishing & grooming. pedi for feet shaping, polishing & moisturizing.</p>
+                   
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-12 col-sm-6 col-md-3">
+            <div class="card hidden">
+                <img src="https://plus.unsplash.com/premium_photo-1661400564101-cde308b77610?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8QXJvbWF0aGVyYXB5fGVufDB8fDB8fHww" class="card-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Aromatherapy</h5>
+                    <p class="card-text">Holistic healing practice using essential oils to promote relaxation, reduce stress, and improve overall well-being.</p>
+                    
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-12 col-sm-6 col-md-3">
+            <div class="card hidden">
+                <img src="https://media.istockphoto.com/id/1357493557/photo/detail-from-buckets-and-white-towels-in-a-sauna-wellness-accessories.webp?a=1&b=1&s=612x612&w=0&k=20&c=B3zzz8AWZm2K3aSsx4V4WH2ONLhrDweFSVfKDhJOK8o=" class="card-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Sauna & Steam</h5>
+                    <p class="card-text">Sauna used for detoxification and relaxation.
+                      A steam-filled room relieving respiratory issues, and relaxation.</p>
+                    
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+<div class="container mt-5">
+    <div class="row">
+        <!-- Card 5 -->
+        <div class="col-12 col-sm-6 col-md-3">
+            <div class="card hidden">
+                <img src="https://media.istockphoto.com/id/1438361473/photo/smiling-woman-relaxingly-lying-on-armchair-using-her-smart-phone-in-bathrobe.webp?a=1&b=1&s=612x612&w=0&k=20&c=9ALNmY1weoz14sbTTEP3ndlmouiCpuGTyY_OWOTyzdQ=" class="card-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Mobile Spa</h5>
+                    <p class="card-text">Mobile Spa is a spa service that travels to clients' homes, offices, or events, offering massages, facials, and other treatments.</p>
+                   
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-12 col-sm-6 col-md-3">
+            <div class="card hidden">
+                <img src="https://media.istockphoto.com/id/503028251/photo/miracle-inducing-hands.webp?a=1&b=1&s=612x612&w=0&k=20&c=BY7NVbOLjZV0i4blyYbo-JImK6dyAQFb0grg9GIlJa8=" class="card-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Destination Spa</h5>
+                    <p class="card-text">Spa offering overnight stays, holistic treatments, and wellness programs in a serene and natural environment.</p>
+                    
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="col-12 col-sm-6 col-md-3">
+            <div class="card hidden">
+                <img src="https://plus.unsplash.com/premium_photo-1661963320607-aebac6fcb40d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8LiUyMEhhaXIlMjBTYWxvbnxlbnwwfHwwfHx8MA%3D%3D" class="card-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Hair Salon</h5>
+                    <p class="card-text">Hair Salon is a specialized establishment offering haircuts, coloring, styling, and other hair care services.</p>
+                    
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="col-12 col-sm-6 col-md-3">
+            <div class="card hidden">
+                <img src="https://media.istockphoto.com/id/1371099927/photo/the-procedure-of-aesthetic-medicine.webp?a=1&b=1&s=612x612&w=0&k=20&c=9c5f4kocJoWDNBMNdp3WdwgCev_cbDd8FejqVlZQBKc=" class="card-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Med-Spa Salon</h5>
+                    <p class="card-text">Medical spa treatments with traditional salon services for a comprehensive beauty and wellness experience.</p>
+                   
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+
+
+
+        <div style="margin-top: 5%;" class="hidden">
+            <h1 style="text-align: center; color:  darkcyan;" >Peaceful Oasis
+            </h1>
+            <p style="text-align: center; font-size: x-large;">Relax, Rejuvenate, Revitalize  Find Your Inner Peace Within"</p>
+        
+
+    </div>
+</div>
+
+
+
+
+<!-- Footer -->
+<footer class="text-center text-lg-start bg-body-tertiary text-muted bg-light mt-3">
+  <!-- Section: Social media -->
+  <section class="d-flex justify-content-center  p-3 border-bottom">
+    
+    <!-- Left -->
+
+    <!-- Right -->
+    <div>
+      <a href="https://www.facebook.com/" class="me-4 text-reset">
+        <i class="fab fa-facebook-f" id="fticon"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-twitter" id="fticon"></i>
+      </a>
+      <a href="https://www.google.com/" class="me-4 text-reset">
+        <i class="fab fa-google" id="fticon"></i>
+      </a>
+      <a href="https://www.instagram.com/" class="me-4 text-reset">
+        <i class="fab fa-instagram" id="fticon"></i>
+      </a>
+      <a href="https://pk.linkedin.com/" class="me-4 text-reset">
+        <i class="fab fa-linkedin" id="fticon"></i>
+      </a>
+     
+    </div>
+      <!-- Right -->
+    </section>
+    <!-- Section: Social media -->
+  
+    <!-- Section: Links  -->
+    <section class="">
+      <div class="container text-center text-md-start mt-5">
+        <!-- Grid row -->
+        <div class="row mt-3">
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!-- Content -->
+            <h4 class="text-uppercase fw-bold mb-4">
+              <i class="fas fa-gem me-3" id="fticon"></i>PRIME FITNESS
+            </h4>
+            <p> 
+              Unlock your potential at PRIME Fitness! Expert trainers, state-of-the-art equipment, and dynamic group classes create an unparalleled fitness experience. Join now and discover a stronger, healthier and happier you!
+            </p>
+          </div>
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!---map--> 
+                <iframe class="googlemap " src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d115805.00247873012!2d67.02326233204872!3d24.901176620098063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1saptech!5e0!3m2!1sen!2s!4v1740496190732!5m2!1sen!2s sty"   width="auto" height="220px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+  
+  
+          <!-- Grid column -->
+          <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+            <p><i class="fas fa-home me-3" id="fticon1"></i> Pakistan, shahrah-e-faisal, Karachi</p>
+            <p>
+              <i class="fas fa-envelope me-3" id="fticon1"></i>
+              <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="4c1c3e2521292a253822293f3f0c2b212d2520622f2321">[email&#160;protected]</a>
+            </p>
+            <p><i class="fas fa-phone me-3" id="fticon1"></i> +92 321 4365879</p>
+            <p><i class="fas fa-print me-3" id="fticon1"></i> +92 398 7654329</p>
+          </div>
+          <!-- Grid column -->
+        </div>
+        <!-- Grid row -->
+      </div>
+    </section>
+    <!-- Section: Links  -->
+  
+    <!-- Copyright -->
+    <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+      © 2025 Copyright:
+      <a class="text-reset fw-bold" href="https://mdbootstrap.com/">PrimeFitness All right reserved.</a>
+    </div>
+    <!-- Copyright -->
+  </footer>
+  <!-- Footer -->
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+
+<!-- Minimal JavaScript for fade-in animations -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // Function to check if element is in viewport
+    function isInViewport(element) {
+      const rect = element.getBoundingClientRect();
+      return (
+        rect.top <= (window.innerHeight || document.documentElement.clientHeight) * 0.9 &&
+        rect.bottom >= 0
+      );
+    }
+    
+    // Get all hidden elements
+    const hiddenElements = document.querySelectorAll('.hidden');
+    
+    // Function to handle scroll animations
+    function handleScrollAnimations() {
+      hiddenElements.forEach(function(element, index) {
+        if (isInViewport(element)) {
+          // Add animation with staggered delay based on index
+          setTimeout(function() {
+            element.classList.add('fade-in-card');
+            element.classList.remove('hidden');
+            element.style.opacity = '0';
+            element.style.animationDelay = (0.1 * (index % 4)) + 's';
+            element.style.animationFillMode = 'forwards';
+          }, 100);
+        }
+      });
+    }
+    
+    // Run on page load
+    handleScrollAnimations();
+    
+    // Add scroll event listener
+    window.addEventListener('scroll', handleScrollAnimations);
+  });
+</script>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</html>

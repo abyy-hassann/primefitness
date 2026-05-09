@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cycling</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" /><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <style>
+       * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+       }
+       .navbar-expand-lg{
+        top: 0;
+        position: sticky;
+        z-index: 1000;
+       }
+ 
+       .navbar-expand-lg ::before{
+        scroll-behavior: smooth;
+       }
+
+       h1 span{
+        color: darkcyan;
+       }
+
+       ul a {
+        color: black;
+       }
+       .nav-link:hover{
+        color: darkcyan;
+       }
+       .card-img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+       }
+       
+       /* Fade-in animation keyframes */
+       @keyframes fadeIn {
+         from { opacity: 0; }
+         to { opacity: 1; }
+       }
+
+       @keyframes fadeInUp {
+         from {
+           opacity: 0;
+           transform: translateY(30px);
+         }
+         to {
+           opacity: 1;
+           transform: translateY(0);
+         }
+       }
+
+       @keyframes fadeInLeft {
+         from {
+           opacity: 0;
+           transform: translateX(-30px);
+         }
+         to {
+           opacity: 1;
+           transform: translateX(0);
+         }
+       }
+
+       @keyframes fadeInRight {
+         from {
+           opacity: 0;
+           transform: translateX(30px);
+         }
+         to {
+           opacity: 1;
+           transform: translateX(0);
+         }
+       }
+       
+       /* Apply animations to elements */
+       .navbar {
+         animation: fadeIn 0.8s ease forwards;
+       }
+       
+       .carousel-item {
+         position: relative;
+       }
+       
+       .carousel-caption {
+         animation: fadeIn 1s ease forwards;
+         animation-delay: 0.5s;
+         opacity: 0;
+       }
+       
+       .carousel-caption h5 {
+         animation: fadeInUp 1s ease forwards;
+         animation-delay: 0.7s;
+         opacity: 0;
+       }
+       
+       .carousel-caption a {
+         animation: fadeInUp 1s ease forwards;
+         animation-delay: 0.9s;
+         opacity: 0;
+         display: inline-block;
+       }
+       
+       h1 {
+         animation: fadeIn 1s ease forwards;
+         animation-delay: 0.3s;
+         opacity: 0;
+       }
+       
+       p {
+         animation: fadeIn 1s ease forwards;
+         animation-delay: 0.5s;
+         opacity: 0;
+       }
+       
+       /* Hidden class for scroll animations */
+       .hidden {
+         opacity: 0;
+       }
+       
+       /* Card animations */
+       .fade-in-card {
+         animation: fadeInUp 0.8s ease forwards;
+       }
+       
+       /* Footer animation */
+       footer {
+         animation: fadeIn 1.2s ease forwards;
+         animation-delay: 0.5s;
+         opacity: 0;
+       }
+    </style>
+</head>
+<body>
+   <!-----navbar---->
+   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid bg-dark">
+      
+      <a class="navbar-brand" href="home.html">
+        <img src="img/logo.jpg.png" alt="" width="300" height="50" class="d-inline-block align-text-top">
+        
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div style="color: darkcyan; margin-left: 250px;" class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+          <li class="nav-item "  >
+            <a class="nav-link " aria-current="page" href="home.html"><b>Home</b></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="about.html"><b>About us</b></a>
+          </li>
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" style=" border-radius: 13%;">
+             <b> Categories </b>
+            </a>
+            <ul class="dropdown-menu " aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="cycling.html">Cycling</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="swimming.html">Swimming</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="sports & fitness .html">Sports & Fitness</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="group.exercise.html">Group Exercise</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="membership.html">Membership</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="saloonandspa.html">Saloon & Spa</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="prime.gallery.html"><b>Gallery</b></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="faq.html"><b>FAQ's</b></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="pricing.html"><b>Prime</b></a>
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+ 
+
+  <!----slider--->
+
+<div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://images.unsplash.com/photo-1530143584546-02191bc84eb5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGN5Y2xpbmd8ZW58MHx8MHx8fDA%3D" class="d-block w-100" height="400px" alt="...">
+        <div style="color: black; margin : 0 0 11% ; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif " class="carousel-caption d-none d-md-block">
+            <h5><b>"Ride as much or as little, or as long or as short as you feel."</b></h5>
+            <h5>GET <span><a href="form.html" style="text-decoration: none; color: darkcyan; ">READY! </span></a></h5>
+            <a class="btn btn-light fade-in-up" href="Enquiry.html" style="animation-delay: 0.7s;">Start Your Journey</a>
+            
+          </div>
+      </div>
+      
+    </div>
+  </div>
+
+<!----card--->
+
+<div class="container mt-5">
+  <div class="row">
+      <!-- Card 1 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card hidden">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2yLSiqJVMVRP0fnMEaxKuygYuq3rNUR3vdw&s" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Improves Cardiovascular</h5>
+                  <p class="card-text"> Regular Exercise Boosts
+                    Physical Activity Improves
+                    Daily Running Enhances 
+                    Cycling Long Distances 
+                    High Intensity  </p>
+                  
+              </div>
+          </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card hidden">
+              <img src="https://media.istockphoto.com/id/1417276700/photo/sports-and-gym-activities.jpg?s=612x612&w=0&k=20&c=z6bqBxz7EiSSQns0-MqK8aHYNHHTdvL3vmVay0tLX2U=" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Strengthen Muscles</h5>
+                  <p class="card-text"> High Intensity Workout
+                    Protein Intake Supports
+                    Muscle Endurance Training
+                    Progressive Overload</p>
+                  
+              </div>
+          </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card hidden">
+              <img src="https://img.freepik.com/free-photo/people-doing-indoor-cycling_23-2149270249.jpg" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Indoor cycling</h5>
+                  <p class="card-text">Stationary Bike Ride  For Fitness
+                    Cycling Builds Leg Strength
+                    Low Impact Cycling Exercise Routine
+                    High Intensity</p>
+                  
+              </div>
+          </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card hidden">
+              <img src="https://media.gettyimages.com/id/1411618757/video/burning-calories-and-increasing-endurance-fit-young-man-exercising-on-a-exercising-bike-in-a.jpg?s=640x640&k=20&c=k4OUmt4JHTktsHYa9CPQjbLq8XFKLhVc1vdclG2SVws=" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Work out plane</h5>
+                  <p class="card-text">Run Daily
+                    Strength Training
+                    Cycle Long Distances 
+                    Jogging Daily
+                    Fast Paced Cardio
+                    Cardio Exercise 
+                    Improves Muscle Tone</p>
+                  
+              </div>
+          </div>
+      </div>
+      
+  </div>
+</div>
+
+<div class="container mt-5">
+  <div class="row">
+      <!-- Card 5 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card hidden">
+              <img src="https://plus.unsplash.com/premium_photo-1661832050577-cea4cb1b9196?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8U3BpbiUyMEN5Y2xpbmd8ZW58MHx8MHx8fDA%3D" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Spin Cycling
+                  </h5>
+                  <p class="card-text">Spin Cycling is a high-energy, low-impact workout. Get ready to sweat & spin. Get ready to sweat & spin.  </p>
+                  
+              </div>
+          </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card hidden">
+              <img src="https://images.unsplash.com/photo-1605235456089-289f866adef2?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fEVuZHVyYW5jZSUyMEN5Y2xpbmd8ZW58MHx8MHx8fDA%3D" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">  Endurance Cycling
+                  </h5>
+                  <p class="card-text"> Endurance Cycling is a low-intensity, long-duration workout. Build cardiovascular fitness & stamina!</p>
+                  
+              </div>
+          </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card hidden">
+              <img src="https://media.istockphoto.com/id/1311401314/photo/recreational-activity.jpg?s=612x612&w=0&k=20&c=eE97A6EFT-EyivQ7RDKhOmXK6AbC9myQQT_1fzFHqx8=" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Recumbent Bike Cycling</h5>
+                  <p class="card-text">Recumbent Bike Cycling is a comfortable, low-impact workout. Easy on joints, great for endurance!</p>
+                 
+              </div>
+          </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card hidden">
+              <img src="https://media.istockphoto.com/id/1202157423/photo/friendly-black-female-therapist-instructing-male-senior-patient-on-static-bicycle-during.webp?a=1&b=1&s=612x612&w=0&k=20&c=Wm3k10qx99eIojaZ5PaiCHqEC4TzG3NnkDSCGVUhq1M=" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title"> Recovery Cycling </h5>
+                  <p class="card-text">Recovery Cycling is a low-intensity, gentle workout. Rejuvenate your body & refresh your mind!</p>
+                  
+              </div>
+          </div>
+      </div>
+      
+  </div>
+</div>
+
+
+<div style="margin-top: 5%;" class="hidden">
+  <h1 style="text-align: center; color:  darkcyan;" >DO IT!</h1>
+  <p style="text-align: center; font-size: x-large;">''Push yourself because no one else is going to do it for you.''</p>
+</div>
+
+
+<!-- Footer -->
+<footer class="text-center text-lg-start bg-body-tertiary text-muted bg-light mt-3">
+  <!-- Section: Social media -->
+  <section class="d-flex justify-content-center  p-3 border-bottom">
+    
+    <!-- Left -->
+
+    <!-- Right -->
+    <div>
+      <a href="https://www.facebook.com/" class="me-4 text-reset">
+        <i class="fab fa-facebook-f" id="fticon"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-twitter" id="fticon"></i>
+      </a>
+      <a href="https://www.google.com/" class="me-4 text-reset">
+        <i class="fab fa-google" id="fticon"></i>
+      </a>
+      <a href="https://www.instagram.com/" class="me-4 text-reset">
+        <i class="fab fa-instagram" id="fticon"></i>
+      </a>
+      <a href="https://pk.linkedin.com/" class="me-4 text-reset">
+        <i class="fab fa-linkedin" id="fticon"></i>
+      </a>
+      
+    </div>
+      <!-- Right -->
+    </section>
+    <!-- Section: Social media -->
+  
+    <!-- Section: Links  -->
+    <section class="">
+      <div class="container text-center text-md-start mt-5">
+        <!-- Grid row -->
+        <div class="row mt-3">
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!-- Content -->
+            <h4 class="text-uppercase fw-bold mb-4">
+              <i class="fas fa-gem me-3" id="fticon"></i>PRIME FITNESS
+            </h4>
+            <p> 
+              Unlock your potential at PRIME Fitness! Expert trainers, state-of-the-art equipment, and dynamic group classes create an unparalleled fitness experience. Join now and discover a stronger, healthier and happier you!
+            </p>
+          </div>
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!---map--> 
+                <iframe class="googlemap " src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d115805.00247873012!2d67.02326233204872!3d24.901176620098063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1saptech!5e0!3m2!1sen!2s!4v1740496190732!5m2!1sen!2s sty"   width="auto" height="220px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+  
+  
+          <!-- Grid column -->
+          <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+            <p><i class="fas fa-home me-3" id="fticon1"></i> Pakistan, shahrah-e-faisal, Karachi</p>
+            <p>
+              <i class="fas fa-envelope me-3" id="fticon1"></i>
+              <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="5b0b2932363e3d322f353e28281b3c363a323775383436">[email&#160;protected]</a>
+            </p>
+            <p><i class="fas fa-phone me-3" id="fticon1"></i> +92 321 4365879</p>
+            <p><i class="fas fa-print me-3" id="fticon1"></i> +92 398 7654329</p>
+          </div>
+          <!-- Grid column -->
+        </div>
+        <!-- Grid row -->
+      </div>
+    </section>
+    <!-- Section: Links  -->
+  
+    <!-- Copyright -->
+    <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+      © 2025 Copyright:
+      <a class="text-reset fw-bold" href="https://mdbootstrap.com/">PrimeFitness All right reserved.</a>
+    </div>
+    <!-- Copyright -->
+  </footer>
+  <!-- Footer -->
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+
+<!-- Minimal JavaScript for fade-in animations -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // Function to check if element is in viewport
+    function isInViewport(element) {
+      const rect = element.getBoundingClientRect();
+      return (
+        rect.top <= (window.innerHeight || document.documentElement.clientHeight) * 0.9 &&
+        rect.bottom >= 0
+      );
+    }
+    
+    // Get all hidden elements
+    const hiddenElements = document.querySelectorAll('.hidden');
+    
+    // Function to handle scroll animations
+    function handleScrollAnimations() {
+      hiddenElements.forEach(function(element, index) {
+        if (isInViewport(element)) {
+          // Add animation with staggered delay based on index
+          setTimeout(function() {
+            element.classList.add('fade-in-card');
+            element.classList.remove('hidden');
+            element.style.opacity = '0';
+            element.style.animationDelay = (0.1 * (index % 4)) + 's';
+            element.style.animationFillMode = 'forwards';
+          }, 100);
+        }
+      });
+    }
+    
+    // Run on page load
+    handleScrollAnimations();
+    
+    // Add scroll event listener
+    window.addEventListener('scroll', handleScrollAnimations);
+  });
+</script>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</html>

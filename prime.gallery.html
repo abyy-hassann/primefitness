@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <title>Document</title>
+    <style>
+        * {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+        .navbar-expand-lg{
+           top: 0;
+           position: sticky;
+           z-index: 1000;
+       }
+       .nav-link :hover{
+       color: darkcyan;
+      }
+      .card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        #fticon{
+          font-size: 30px;
+        }
+        #fticon1{
+          font-size: 20px;
+        }
+        /* Fade-in animation styles */
+        @keyframes fadeIn {
+          from { opacity: 0; }
+          to { opacity: 1; }
+        }
+        
+        .fade-in {
+          opacity: 0;
+          animation: fadeIn 1s ease-in-out forwards;
+        }
+        
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+        .delay-500 { animation-delay: 0.5s; }
+        /* Animation styles */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes fadeInScale {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 1s ease forwards;
+        }
+        
+        .fade-in-up {
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards;
+        }
+        
+        .fade-in-scale {
+            opacity: 0;
+            animation: fadeInScale 1s ease forwards;
+        }
+        
+        .animate-on-scroll {
+            opacity: 0;
+            transition: opacity 0.8s ease, transform 0.8s ease;
+            transform: translateY(20px);
+        }
+        
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+      </style>
+</head>
+<body>
+   <!-----navbar---->
+   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid bg-dark">
+      
+      <a class="navbar-brand" href="home.html">
+        <img src="img/logo.jpg.png" alt="" width="300" height="50" class="d-inline-block align-text-top">
+        
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div style="color: darkcyan; margin-left: 250px;" class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+          <li class="nav-item "  >
+            <a class="nav-link " aria-current="page" href="home.html"><b>Home</b></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="about.html"><b>About us</b></a>
+          </li>
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" style=" border-radius: 13%;">
+             <b> Categories </b>
+            </a>
+            <ul class="dropdown-menu " aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="cycling.html">Cycling</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="swimming.html">Swimming</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="sports & fitness .html">Sports & Fitness</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="group.exercise.html">Group Exercise</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="membership.html">Membership</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="saloonandspa.html">Saloon & Spa</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="prime.gallery.html"><b>Gallery</b></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="faq.html"><b>FAQ's</b></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="pricing.html"><b>Prime</b></a>
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+ 
+ <!------slider--->
+ <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://media.istockphoto.com/id/2154202699/photo/dark-gym-interior-with-sports-equipment-empty-room-in-the-morning.jpg?s=612x612&w=0&k=20&c=Z2tt0g_VscMP0blcJk4oka7h3niwntI3UnLZR9tmR_g=" class="d-block w-100" height="400px" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+            <h5 style=" color: rgb(248, 62, 62); font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ; font-weight: bold; font-size: xx-large;" > Where Fitness Dreams Come True</h5>
+            <p style=" color: rgb(248, 62, 62); font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ; font-weight: bold; font-size: large;" >Prime Fitness Transforming Lives Daily</p>
+            <a class="btn btn-light fade-in-up" href="Enquiry.html" style="animation-delay: 0.7s;">Fit it Now</a>
+          </div>
+      </div>
+    </div>
+  </div>
+<!--line-->
+<div style="margin-top: 5%;">
+    <h1 style="text-align: center; color:  darkcyan;" >Stay Focused</h1>
+    <p style="text-align: center; font-size: x-large;">PRIME FITNESS started with a simple idea: "Redefining Fitness for Everyone." We envisioned a space where both beginners &athletes could become their best versions. Our journey is not just about being a gym but about sparking a fitness revolution!</p>
+  </div>
+  </div>
+
+
+<!--cardgllery-->
+<div class="container mt-5">
+    <div class="row">
+        <!-- Card 1 -->
+        <div class="col-12 col-sm-6 col-md-4">
+            <div class="card">
+                <img src="https://media.istockphoto.com/id/1383631745/photo/exersice-machine-gym-sports-tranning-exercise-equipment.jpg?s=612x612&w=0&k=20&c=97y5seSsWB5L3caNIJj2CI5C3Al6wGwZxm0-oY8daNs=" class="card-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Strength Training Area</h5>
+                    <p class="card-text">Welcome to our strength training area, where you can unlock your full potential and transform your body. Our state-of-the-art equipment and <b>Expert Trainers </b> will guide you through a journey of self-discovery and empowerment. Whether you're a beginner or an experienced athlete, our strength training programs are designed to help you build muscle, increase endurance, and boost confidence. So come and experience the power of strength training for yourself "</p>
+                    
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-12 col-sm-6 col-md-4">
+            <div class="card">
+                <img src="https://media.istockphoto.com/id/1209911484/photo/row-of-dumbbell-in-fitness-gym.webp?a=1&s=612x612&w=0&k=20&c=R4XAa9RvpBfKtBZtyT-g_0FP4Cu6iSB6ca3JneeuSR0=" class="card-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Specific Equipment</h5>
+                    <p class="card-text">Our gym is equipped with the latest and most advanced equipment to help you achieve your fitness goals. Our equipment includes treadmills, ellipticals, stationary bikes, free weights, strength training machines, and cardio equipment. Our equipment is regularly maintained to ensure a safe and effective workout experience. Our trained staff will also guide you on how to use the  <b> Equipment  </b> correctly, helping you achieve your fitness goals.</p>
+                    
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-12 col-sm-6 col-md-4">
+            <div class="card">
+                <img src="https://media.istockphoto.com/id/2194864012/photo/back-view-silhouette-sportswoman-woman-fitness-trainer-walk-with-water-bottle-in-sport-club.webp?a=1&b=1&s=612x612&w=0&k=20&c=Vlhr0CDV10vT_bJ1jGRaHVEBUoW5KHQ7iy58CSE-Quw=" class="card-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Elite Trainers</h5>
+                    <p class="card-text">Highly skilled and experienced professionals who provide personalized fitness coaching, expert guidance, and motivation to help clients achieve their wellness and fitness goals. With a focus on customized workout plans, cutting-edge techniques, and unparalleled support, Elite Trainers empower clients to reach new heights of physical and mental well-being, delivering transformative fitness experiences tailored to each client's unique needs and aspirations.</p>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+  </div>
+
+
+<div class="container mt-5">
+  <div class="row">
+<!-- Card 4 -->
+<div class="col-12 col-sm-6 col-md-4">
+<div class="card">
+  <img src="https://media.istockphoto.com/id/1196808814/photo/athletes-taking-a-selfie-with-the-mobile-in-the-gym.webp?a=1&b=1&s=612x612&w=0&k=20&c=fiL_Yx5QT6Hy1dgDdOMAkX49MXisPZjO6TlVFvxp0j0=" alt="...">
+  <div class="card-body">
+      <h5 class="card-title">Community Spirit</h5>
+      <p class="card-text">At PRIME Fitness, we're more than just a gym - we're a community. We believe that fitness is a journey, not a solo activity. Our members motivate, support, and inspire each other to reach new heights. We foster a sense of belonging, camaraderie, and accountability, helping you stay committed to your goals. Join our community and experience the power of collective energy, motivation, support.</p>
+     
+  </div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="col-12 col-sm-6 col-md-4">
+<div class="card">
+  <img src="https://media.istockphoto.com/id/802403572/photo/close-up-of-some-treadmills.jpg?s=612x612&w=0&k=20&c=cVI_8oWsSwmF0XSllAKmL4mY83pHuheMucrHLXSRQ24=" class="card-img" alt="...">
+  <div class="card-body">
+      <h5 class="card-title">Cardio Machines:</h5>
+      <p class="card-text">cardio machines are designed to help you push your limits and achieve your fitness goals. From treadmills and ellipticals to stationary bikes and rowing machines, our extensive range of cardio equipment offers a variety of options to suit every workout style. With advanced features like heart rate monitoring, customizable workout programs, and virtual training routes, you'll be able to track your progress, challenge yourself, and stay motivated every step of the way.</p>
+      
+  </div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="col-12 col-sm-6 col-md-4">
+<div class="card">
+  <img src="https://media.istockphoto.com/id/1437851885/photo/weight-training-equipment-in-a-modern-gym.webp?a=1&b=1&s=612x612&w=0&k=20&c=M6mqTBp9I191B5I9YUjr0Pfg3lBLd5rWPbQL9i9gs98=" class="card-img" alt="...">
+  <div class="card-body">
+      <h5 class="card-title">Weight Machines</h5>
+      <p class="card-text">Machines is designed to target specific muscle groups, providing a safe and effective way to build strength and tone your body. From chest presses and shoulder rotations to leg curls and calf raises, our weight machines offer a variety of exercises to help you achieve a full-body workout. With adjustable weights and ergonomic designs, our machines accommodate users of all fitness levels, allowing you to work at your own pace and comfort level.</p>
+      
+  </div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="container mt-5">
+<div class="row">
+<!-- Card 1 -->
+<div class="col-12 col-sm-6 col-md-4">
+  <div class="card">
+      <img src="https://media.istockphoto.com/id/1860710155/photo/fitness-instructor-lunging-forward-with-dumb-bells-in-gym.webp?a=1&b=1&s=612x612&w=0&k=20&c=xNUG-g0HIWfTlYzZWDfYtFN1W-R7dza4EdAyWhO27cc=" class="card-img" alt="...">
+      <div class="card-body">
+          <h5 class="card-title">Free Weights</h5>
+          <p class="card-text"> Our dumbbells, kettlebells, barbells, and weight plates offer a range of options for strength training, powerlifting,  or as a complement to your existing and functional exercises. Whether you're a seasoned athlete or just starting out, our free weights provide the freedom to move and exercise naturally, targeting multiple muscle groups and improving overall coordination and balance.</p>
+         
+      </div>
+  </div>
+</div>
+
+<!-- Card 2 -->
+<div class="col-12 col-sm-6 col-md-4">
+  <div class="card">
+      <img src="https://plus.unsplash.com/premium_photo-1666736569032-8480d5009e70?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8UmVzaXN0YW5jZSUyMEJhbmRzJTNBfGVufDB8fDB8fHww" class="card-img" alt="...">
+      <div class="card-body">
+          <h5 class="card-title">Resistance Bands</h5>
+          <p class="card-text">resistance bands. Lightweight, portable, and easy to use, these bands provide a challenging and effective way to build strength, improve flexibility, and enhance mobility. With varying levels of resistance, our bands are perfect for users of all fitness levels, from beginners to seasoned athletes. Use them for strength training, rehabilitation, or as a complement to your existing.</p>
+          
+      </div>
+  </div>
+</div>
+
+<!-- Card 3 -->
+<div class="col-12 col-sm-6 col-md-4">
+  <div class="card">
+      <img src="https://media.istockphoto.com/id/1066842198/photo/weights-training-equipment.jpg?s=612x612&w=0&k=20&c=YEoleKUuD1-ThcrHGjE21pUKPE9hxC55mgB-h8F6eao=" class="card-img" alt="...">
+      <div class="card-body">
+          <h5 class="card-title">Benches </h5>
+          <p class="card-text">weightlifting and strength training to stretching and rehabilitation. With flat, incline, and decline options, our benches allow you to target specific muscle groups and work at a comfortable angle. Built with durability and comfort in mind, our benches feature cushioned surfaces, sturdy frames, and easy-to-use adjustments, ensuring a safe and effective workout every time.</p>
+          
+      </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+<div class="container mt-5">
+<div class="row">
+<!-- Card 4 -->
+<div class="col-12 col-sm-6 col-md-4">
+<div class="card">
+<img src="https://media.istockphoto.com/id/1313983968/photo/woman-doing-a-back-squat.webp?a=1&b=1&s=612x612&w=0&k=20&c=lA_QyinmR52m-NV8yUlRTIlEv6hYS3t3pIGy3p6PvS8=" class="card-img" alt="...">
+<div class="card-body">
+<h5 class="card-title">Squat Rack</h5>
+<p class="card-text">stable platform for performing squats, deadlifts, and other strength training exercises. With adjustable height settings and a  promoting strength, tone, and flexibility. sturdy frame, our squat racks accommodate users of all sizes and skill levels. The rack's design allows for easy entry and exit, while the safety pins and spotter arms provide added peace of mind, ensuring a secure and effective workout.</p>
+
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="col-12 col-sm-6 col-md-4">
+<div class="card">
+<img src="https://media.istockphoto.com/id/1159168752/photo/woman-athlete-doing-pull-ups.webp?a=1&b=1&s=612x612&w=0&k=20&c=mtpzV6jnG0vERLA8nq3wj_CksnJsnaA2c1ZmO4fIFvU=" class="card-img" alt="...">
+<div class="card-body">
+<h5 class="card-title">Pull-Up Bar</h5>
+<p class="card-text">Designed for durability and comfort, our pull-up bar features a solid steel construction, cushioned grip, and multiple grip positions promoting strength, tone, and flexibility. to accommodate various hand positions and exercises. Whether you're working on pull-ups, chin-ups, or leg raises, our pull-up bar provides a secure and challenging way to build strength, endurance, and overall upper body fitness.</p>
+
+</div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="col-12 col-sm-6 col-md-4">
+<div class="card">
+<img src="https://media.istockphoto.com/id/2174188980/photo/side-view-of-fit-man-pulling-rope-at-the-gym.webp?a=1&s=612x612&w=0&k=20&c=X7PDHxJVy2OsP96PiwuHBjtG1J8C2RCuWLfw0i_6dsQ=" class="card-img" alt="...">
+<div class="card-body">
+<h5 class="card-title">Cable Machines</h5>
+<p class="card-text"> target multiple muscle groups, providing a comprehensive workout experience. With adjustable pulleys, interchangeable cables, and a range of attachments, our cable machines enable you to perform a variety of exercises, from chest presses and shoulder rotations to leg curls and tricep extensions. The smooth, consistent motion of our cable machines helps to isolate specific muscles, promoting strength, tone, and flexibility.</p>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="container mt-5">
+<div class="row">
+<!-- Card 1 -->
+<div class="col-12 col-sm-6 col-md-4">
+  <div class="card">
+      <img src="https://media.istockphoto.com/id/1481304094/photo/man-fitness-and-drinking-water-bottle-for-detox-after-workout-exercise-or-cardio-training.webp?a=1&b=1&s=612x612&w=0&k=20&c=qAxaLfBeyAyjrci1z3xBgsPh7o0Gbje-w634AcTXP_c=" class="card-img" alt="...">
+      <div class="card-body">
+          <h5 class="card-title">Water Dispensers</h5>
+          <p class="card-text"> Located throughout the gym, our water dispensers provide easy access to cold, filtered water, helping you replenish fluids and recharge your energy. With clean and sanitary dispensing systems, you can feel confident in the quality of the water, and our eco-friendly design helps reduce waste and minimize our environmental footprint.</p>
+          
+      </div>
+  </div>
+</div>
+
+<!-- Card 2 -->
+<div class="col-12 col-sm-6 col-md-4">
+  <div class="card">
+      <img src="https://media.istockphoto.com/id/1097318556/photo/concentration-is-the-key-to-successful-sports-training.webp?a=1&b=1&s=612x612&w=0&k=20&c=JAfROH8JegooWOM0MX1puqles7tdtgps8lYj2qmEC1w=" class="card-img" alt="...">
+      <div class="card-body">
+          <h5 class="card-title">Towels</h5>
+          <p class="card-text">hygienic towel service. Our gym provides a steady supply of clean towels, available for use during your visit. From wiping down equipment to drying off after a shower, our towels are designed to keep you comfortable and refreshed. We prioritize cleanliness and hygiene, ensuring that our towels are laundered regularly and always. </p>
+          
+      </div>
+  </div>
+</div>
+
+<!-- Card 3 -->
+<div class="col-12 col-sm-6 col-md-4">
+  <div class="card">
+      <img src="https://media.istockphoto.com/id/1071740182/photo/orange-locker-in-the-sport-club.webp?a=1&b=1&s=612x612&w=0&k=20&c=7OON13fMr3T-weErNb3le_XEvamWleZ4N9AcIbYLSDY=" class="card-img" alt="...">
+      <div class="card-body">
+          <h5 class="card-title">Locker Rooms</h5>
+          <p class="card-text">Designed for comfort and convenience, our locker rooms feature secure lockers, clean showers, and amenities such as hair dryers, towels, and toiletries. Our locker rooms are meticulously maintained to ensure a clean and hygienic environment, providing you with a relaxing space to prepare for your workout or unwind afterwards.</p>
+          
+      </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+<div class="container mt-5">
+<div class="row">
+<!-- Card 4 -->
+<div class="col-12 col-sm-6 col-md-4">
+<div class="card">
+<img src="https://media.istockphoto.com/id/1208521102/photo/young-fit-woman-making-a-selfie-in-gym-after-exercise.webp?a=1&b=1&s=612x612&w=0&k=20&c=TeWRyb5lr__6TicwjauYBshq_MR-7Ov4kUomsZfiVuc=" class="card-img" alt="...">
+<div class="card-body">
+<h5 class="card-title">Mirrors</h5>
+<p class="card-text">perfect your pose with our large, high-quality mirrors. Strategically placed throughout the gym, our mirrors provide an unobstructed view of your movements, allowing you to monitor your technique, adjust your posture, and optimize your workout. With crystal-clear reflections, our mirrors help you stay focused, motivated, and confident as you push yourself to reach new fitness heights.</p>
+
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="col-12 col-sm-6 col-md-4">
+<div class="card">
+<img src="https://media.istockphoto.com/id/94921127/photo/modern-shower-room-with-silver-showers-and-dispensers.webp?a=1&b=1&s=612x612&w=0&k=20&c=quF5MKtvCdTp43BMRIkdVhnXHYSMRAoVmurioSMvQiM=" class="card-img" alt="...">
+<div class="card-body">
+<h5 class="card-title">Shower Facilities</h5>
+<p class="card-text">ejuvenate and refresh yourself after a workout with our clean, spacious, and well-maintained shower facilities. Equipped with modern fixtures and amenities, our showers provide a comfortable and invigorating way to wash away sweat and fatigue. With ample hot water, gentle water pressure, and fresh towels at your disposal, you'll feel revitalized and ready to take on the day. </p>
+
+</div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="col-12 col-sm-6 col-md-4">
+<div class="card">
+<img src="https://media.istockphoto.com/id/700722040/photo/happy-mature-woman-with-a-yoga-mat-in-health-club.webp?a=1&b=1&s=612x612&w=0&k=20&c=D9LnnEfG0O4vi0ohAxlc2NWk08akJTbMgB27Jzb2iNQ=" class="card-img" alt="...">
+<div class="card-body">
+<h5 class="card-title">Mats</h5>
+<p class="card-text">Get a grip on your fitness goals with our high-quality, easy-to-clean exercise mats. Designed for comfort and durability, our mats provide the perfect surface for stretching, yoga, Pilates, and other floor-based exercises. With cushioned support and textured grip, our mats help reduce impact, prevent slipping, and keep you stable, allowing you to focus on your workout. </p>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+  
+
+<!-- Footer -->
+<footer class="text-center text-lg-start bg-body-tertiary text-muted bg-light mt-3">
+    <!-- Section: Social media -->
+    <section class="d-flex justify-content-center  p-3 border-bottom">
+      
+      <!-- Left -->
+  
+      <!-- Right -->
+      <div>
+        <a href="https://www.facebook.com/" class="me-4 text-reset">
+          <i class="fab fa-facebook-f" id="fticon"></i>
+        </a>
+        <a href="" class="me-4 text-reset">
+          <i class="fab fa-twitter" id="fticon"></i>
+        </a>
+        <a href="https://www.google.com/" class="me-4 text-reset">
+          <i class="fab fa-google" id="fticon"></i>
+        </a>
+        <a href="https://www.instagram.com/" class="me-4 text-reset">
+          <i class="fab fa-instagram" id="fticon"></i>
+        </a>
+        <a href="https://pk.linkedin.com/" class="me-4 text-reset">
+          <i class="fab fa-linkedin" id="fticon"></i>
+        </a>
+       
+      </div>
+        <!-- Right -->
+      </section>
+      <!-- Section: Social media -->
+    
+      <!-- Section: Links  -->
+      <section class="">
+        <div class="container text-center text-md-start mt-5">
+          <!-- Grid row -->
+          <div class="row mt-3">
+            <!-- Grid column -->
+            <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+              <!-- Content -->
+              <h4 class="text-uppercase fw-bold mb-4">
+                <i class="fas fa-gem me-3" id="fticon"></i>PRIME FITNESS
+              </h4>
+              <p> 
+                Unlock your potential at PRIME Fitness! Expert trainers, state-of-the-art equipment, and dynamic group classes create an unparalleled fitness experience. Join now and discover a stronger, healthier and happier you!
+              </p>
+            </div>
+            <!-- Grid column -->
+            <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+              <!---map--> 
+                  <iframe class="googlemap " src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d115805.00247873012!2d67.02326233204872!3d24.901176620098063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1saptech!5e0!3m2!1sen!2s!4v1740496190732!5m2!1sen!2s sty"   width="auto" height="220px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+
+
+            <!-- Grid column -->
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+              <!-- Links -->
+              <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+              <p><i class="fas fa-home me-3" id="fticon1"></i> Pakistan, shahrah-e-faisal, Karachi</p>
+              <p>
+                <i class="fas fa-envelope me-3" id="fticon1"></i>
+                <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f9a98b90949c9f908d979c8a8ab99e94989095d79a9694">[email&#160;protected]</a>
+              </p>
+              <p><i class="fas fa-phone me-3" id="fticon1"></i> +92 321 4365879</p>
+              <p><i class="fas fa-print me-3" id="fticon1"></i> +92 398 7654329</p>
+            </div>
+            <!-- Grid column -->
+          </div>
+          <!-- Grid row -->
+        </div>
+      </section>
+      <!-- Section: Links  -->
+    
+      <!-- Copyright -->
+      <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+        © 2025 Copyright:
+        <a class="text-reset fw-bold" href="https://mdbootstrap.com/">PrimeFitness All right reserved.</a>
+      </div>
+      <!-- Copyright -->
+    </footer>
+    <!-- Footer -->
+  
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // Add animation classes to main elements
+    const navbar = document.querySelector('.navbar');
+    const carousel = document.querySelector('.carousel');
+    const stayFocused = document.querySelector('div[style="margin-top: 5%;"]');
+    const footer = document.querySelector('footer');
+    
+    // Add initial animation classes
+    navbar.classList.add('fade-in');
+    carousel.classList.add('fade-in');
+    carousel.style.animationDelay = '0.2s';
+    
+    if (stayFocused) {
+      stayFocused.classList.add('fade-in-up');
+      stayFocused.style.animationDelay = '0.4s';
+    }
+    
+    // Add animation classes to card rows
+    const cardRows = document.querySelectorAll('.container .row');
+    cardRows.forEach((row, index) => {
+      row.classList.add('animate-on-scroll');
+    });
+    
+    // Add hover effect to cards
+    const cards = document.querySelectorAll('.card');
+    cards.forEach(card => {
+      card.classList.add('card-hover');
+    });
+    
+    // Function to check if element is in viewport and animate
+    function checkScroll() {
+      const animateElements = document.querySelectorAll('.animate-on-scroll');
+      
+      animateElements.forEach(element => {
+        const elementTop = element.getBoundingClientRect().top;
+        const elementVisible = 150;
+        
+        if (elementTop < window.innerHeight - elementVisible) {
+          element.classList.add('visible');
+        }
+      });
+    }
+    
+    // Run on load
+    checkScroll();
+    
+    // Run on scroll
+    window.addEventListener('scroll', checkScroll);
+  });
+</script>
+</body>
+</html>
+

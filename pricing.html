@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRIME FITNESS - Membership Plans</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .navbar-expand-lg{
+            top: 0;
+            position: sticky;
+            z-index: 1000;
+        }
+        .nav-link :hover{
+            color: darkcyan;
+        }
+        .card :hover{
+            box-shadow: gray;
+        }
+        .carousel-item img{
+            filter: contrast(150%);
+            filter: blur(4px);
+        }
+        h1{
+            margin-top: 3%;
+            text-align: center;
+            font-family: "Lato", serif;
+            font-style: normal;
+        }
+        h3{
+            text-align: center;
+            font-family: "Lato", serif;
+            font-weight: bold;
+            font-size: xx-large;
+        }
+        #fticon{
+            font-size: 30px;
+        }
+        #fticon1{
+            font-size: 20px;
+        }
+        
+        /* Animation styles */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes fadeInScale {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 1s ease forwards;
+        }
+        
+        .fade-in-up {
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards;
+        }
+        
+        .fade-in-scale {
+            opacity: 0;
+            animation: fadeInScale 1s ease forwards;
+        }
+        
+        .animate-on-scroll {
+            opacity: 0;
+            transition: opacity 0.8s ease, transform 0.8s ease;
+            transform: translateY(20px);
+        }
+        
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Pricing specific styles */
+        .pricing-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            padding: 40px 30px;
+            flex: 1;
+            min-width: 280px;
+            max-width: 350px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .pricing-card:not(.featured):hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .pricing-card.featured {
+            box-shadow: 0 10px 30px rgba(10,6,255,0.2);
+            position: relative;
+            transform: scale(1.05);
+            z-index: 1;
+        }
+        
+        .pricing-card.featured:hover {
+            transform: scale(1.08);
+            box-shadow: 0 20px 40px rgba(10,6,255,0.3);
+        }
+        
+        .feature-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            flex: 1;
+            min-width: 250px;
+            max-width: 300px;
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .cta-button {
+            background-color: white;
+            color: darkcyan;
+            border: 2px solid darkcyan;
+            padding: 14px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            background-color: darkcyan;
+            color: white;
+        }
+        
+        .cta-button.featured {
+            background-color: darkcyan;
+            color: white;
+            border: none;
+        }
+        
+        .cta-button.featured:hover {
+            background-color: white;
+            color: darkcyan;
+            border: 2px solid darkcyan;
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+        }
+        
+        .faq-question {
+            cursor: pointer;
+            padding: 15px;
+            background-color: #f8f8f8;
+            border-radius: 5px;
+            margin: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .faq-answer {
+            display: none;
+            padding: 15px;
+            border: 1px solid #f0f0f0;
+            border-top: none;
+            border-radius: 0 0 5px 5px;
+        }
+        
+        .billing-toggle {
+            margin: 40px auto;
+            max-width: 300px;
+        }
+        
+        .toggle-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 30px;
+            padding: 5px;
+        }
+        
+        .toggle-option {
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+        }
+        
+        .toggle-option.active {
+            background-color: darkcyan;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-----navbar---->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid bg-dark">
+          
+          <a class="navbar-brand" href="home.html">
+            <img src="img/logo.jpg.png" alt="" width="300" height="50" class="d-inline-block align-text-top">
+            
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div style="color: darkcyan; margin-left: 250px;" class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+              <li class="nav-item "  >
+                <a class="nav-link " aria-current="page" href="home.html"><b>Home</b></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " aria-current="page" href="about.html"><b>About us</b></a>
+              </li>
+              
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" style=" border-radius: 13%;">
+                 <b> Categories </b>
+                </a>
+                <ul class="dropdown-menu " aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="cycling.html">Cycling</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="swimming.html">Swimming</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="sports & fitness .html">Sports & Fitness</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="group.exercise.html">Group Exercise</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="membership.html">Membership</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="saloonandspa.html">Saloon & Spa</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " aria-current="page" href="prime.gallery.html"><b>Gallery</b></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " aria-current="page" href="faq.html"><b>FAQ's</b></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " aria-current="page" href="pricing.html"><b>Prime</b></a>
+              </li>
+              
+            </ul>
+          </div>
+        </div>
+      </nav>
+     
+    <!-- Hero Section -->
+    <div id="carouselExampleSlidesOnly" class="carousel slide fade-in" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://media.istockphoto.com/id/1341302674/photo/man-in-the-gym-paying-with-smart-phone.webp?a=1&b=1&s=612x612&w=0&k=20&c=4jr5-eNODzjR-fjryw0-nqM3MgZ8Mxq4VsMKk2rsOIk=" class="d-block w-100" height="450px" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 style="color: rgb(248, 62, 62); font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; font-size: xx-large;" class="fade-in-up" style="animation-delay: 0.3s;">CHOOSE YOUR FITNESS JOURNEY</h5>
+                    <p style="color: rgb(248, 62, 62); font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-weight: bold; font-size: large;" class="fade-in-up" style="animation-delay: 0.5s;">Flexible membership options designed to fit your lifestyle and fitness goals.</p>
+                    
+                    <!-- Billing Toggle -->
+                    <div class="billing-toggle fade-in-up" style="animation-delay: 0.7s;">
+                        <div class="toggle-container">
+                            <span id="monthlyLabel" class="toggle-option active">Monthly</span>
+                            <span id="annualLabel" class="toggle-option">Annual</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pricing Section -->
+    <section class="container py-5 fade-in-scale" style="animation-delay: 0.8s;">
+        <div class="row justify-content-center g-4">
+            <!-- Basic Plan -->
+            <div class="col-md-4 col-sm-6">
+                <div class="pricing-card card-hover">
+                    <h3 style="font-size: 22px; margin-top: 0; color: #333;">Basic</h3>
+                    <div class="price-container">
+                        <div class="monthly-price" style="display: block;">
+                            <h2 style="font-size: 48px; margin: 20px 0; color: darkcyan;">$29<span style="font-size: 18px; color: #666;">/month</span></h2>
+                        </div>
+                        <div class="annual-price" style="display: none;">
+                            <h2 style="font-size: 48px; margin: 20px 0; color: darkcyan;">$290<span style="font-size: 18px; color: #666;">/year</span></h2>
+                            <p style="color: darkcyan; margin-top: -15px; font-weight: 500;">Save $58</p>
+                        </div>
+                    </div>
+                    <ul style="list-style: none; padding: 0; margin: 30px 0; text-align: left;">
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ Gym Access (6AM - 8PM)</li>
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ Standard Equipment</li>
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ 2 Group Classes / Month</li>
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ Locker Access</li>
+                        <li style="padding: 10px 0; color: #ccc;">✗ Personal Training</li>
+                        <li style="padding: 10px 0; color: #ccc;">✗ Nutrition Planning</li>
+                    </ul>
+                    <!-- <button class="cta-button">Get Started</button> -->
+                </div>
+            </div>
+
+            <!-- Standard Plan -->
+            <div class="col-md-4 col-sm-6">
+                <div class="pricing-card featured">
+                    <div style="position: absolute; top: -15px; left: 0; right: 0; text-align: center;">
+                        <span style="background-color: darkcyan; color: white; padding: 5px 15px; border-radius: 20px; font-size: 14px; font-weight: 600;">MOST POPULAR</span>
+                    </div>
+                    <h3 style="font-size: 22px; margin-top: 0; color: #333;">Standard</h3>
+                    <div class="price-container">
+                        <div class="monthly-price" style="display: block;">
+                            <h2 style="font-size: 48px; margin: 20px 0; color: darkcyan;">$49<span style="font-size: 18px; color: #666;">/month</span></h2>
+                        </div>
+                        <div class="annual-price" style="display: none;">
+                            <h2 style="font-size: 48px; margin: 20px 0; color: darkcyan;">$490<span style="font-size: 18px; color: #666;">/year</span></h2>
+                            <p style="color: darkcyan; margin-top: -15px; font-weight: 500;">Save $98</p>
+                        </div>
+                    </div>
+                    <ul style="list-style: none; padding: 0; margin: 30px 0; text-align: left;">
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ 24/7 Gym Access</li>
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ Full Equipment Access</li>
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ Unlimited Group Classes</li>
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ Locker + Towel Service</li>
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ 1 PT Session / Month</li>
+                        <li style="padding: 10px 0; color: #ccc;">✗ Nutrition Planning</li>
+                    </ul>
+                    <!-- <button class="cta-button featured">Get Started</button> -->
+                </div>
+            </div>
+
+            <!-- Premium Plan -->
+            <div class="col-md-4 col-sm-6">
+                <div class="pricing-card card-hover">
+                    <h3 style="font-size: 22px; margin-top: 0; color: #333;">Premium</h3>
+                    <div class="price-container">
+                        <div class="monthly-price" style="display: block;">
+                            <h2 style="font-size: 48px; margin: 20px 0; color: darkcyan;">$79<span style="font-size: 18px; color: #666;">/month</span></h2>
+                        </div>
+                        <div class="annual-price" style="display: none;">
+                            <h2 style="font-size: 48px; margin: 20px 0; color: darkcyan;">$790<span style="font-size: 18px; color: #666;">/year</span></h2>
+                            <p style="color: darkcyan; margin-top: -15px; font-weight: 500;">Save $158</p>
+                        </div>
+                    </div>
+                    <ul style="list-style: none; padding: 0; margin: 30px 0; text-align: left;">
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ 24/7 Gym Access</li>
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ Full Equipment Access</li>
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ Unlimited Group Classes</li>
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ Premium Locker + Towel</li>
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ 4 PT Sessions / Month</li>
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✓ Personalized Nutrition Plan</li>
+                    </ul>
+                    <!-- <button class="cta-button">Get Started</button> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="bg-light py-5 animate-on-scroll">
+        <div class="container text-center">
+            <h2 class="mb-5" style="color: darkcyan;">All Memberships Include</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4 col-sm-6">
+                    <div class="feature-card card-hover">
+                        <div style="font-size: 40px; margin-bottom: 20px;"><i class="fa-solid fa-dumbbell"></i></div>
+                        <h3 style="margin-bottom: 15px; font-size: 24px;">State-of-the-Art Equipment</h3>
+                        <p style="color: #666;">Access to premium fitness equipment for all your workout needs.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="feature-card card-hover">
+                        <div style="font-size: 40px; margin-bottom: 20px;"><i class="fa-solid fa-users"></i></div>
+                        <h3 style="margin-bottom: 15px; font-size: 24px;">Supportive Community</h3>
+                        <p style="color: #666;">Join a community of like-minded individuals on their fitness journey.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="feature-card card-hover">
+                        <div style="font-size: 40px; margin-bottom: 20px;"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <h3 style="margin-bottom: 15px; font-size: 24px;">Mobile App Access</h3>
+                        <p style="color: #666;">Track your progress and book classes through our convenient mobile app.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="container py-5 animate-on-scroll">
+        <h2 class="text-center mb-5" style="color: darkcyan;">Frequently Asked Questions</h2>
+        
+        <div class="faq-item">
+            <h3 class="faq-question">
+                Can I freeze my membership?
+                <span>+</span>
+            </h3>
+            <div class="faq-answer">
+                <p>Yes, you can freeze your membership for up to 3 months per year with a small administrative fee.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <h3 class="faq-question">
+                Is there a joining fee?
+                <span>+</span>
+            </h3>
+            <div class="faq-answer">
+                <p>There is a one-time joining fee of $49 for all new members, which covers your induction and welcome pack.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <h3 class="faq-question">
+                What is your cancellation policy?
+                <span>+</span>
+            </h3>
+            <div class="faq-answer">
+                <p>You can cancel your membership with 30 days' notice after the minimum contract period of 3 months.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section style="background-color: darkcyan; color: white; padding: 80px 20px; text-align: center;" class="animate-on-scroll">
+        <div class="container">
+            <h2 style="font-size: 36px; margin-bottom: 20px;">Ready to Start Your Fitness Journey?</h2>
+            <p style="font-size: 18px; margin-bottom: 30px;">Join today and get your first month at 50% off!</p>
+            <!-- <button class="btn btn-light btn-lg" style="color: darkcyan; font-weight: 600; border-radius: 30px; padding: 10px 40px;">Join Now</button> -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center text-lg-start bg-body-tertiary text-muted bg-light mt-3">
+        <!-- Section: Social media -->
+        <section class="d-flex justify-content-center p-3 border-bottom">
+            <!-- Right -->
+            <div>
+                <a href="https://www.facebook.com/" class="me-4 text-reset">
+                    <i class="fab fa-facebook-f" id="fticon"></i>
+                </a>
+                <a href="https://www.facebook.com/" class="me-4 text-reset">
+                    <i class="fab fa-twitter" id="fticon"></i>
+                </a>
+                <a href="https://www.google.com/" class="me-4 text-reset">
+                    <i class="fab fa-google" id="fticon"></i>
+                </a>
+                <a href="https://www.instagram.com/" class="me-4 text-reset">
+                    <i class="fab fa-instagram" id="fticon"></i>
+                </a>
+                <a href="https://pk.linkedin.com/" class="me-4 text-reset">
+                    <i class="fab fa-linkedin" id="fticon"></i>
+                </a>
+                
+            </div>
+            <!-- Right -->
+        </section>
+        <!-- Section: Social media -->
+        
+        <!-- Section: Links  -->
+        <section class="">
+            <div class="container text-center text-md-start mt-5">
+                <!-- Grid row -->
+                <div class="row mt-3">
+                    <!-- Grid column -->
+                    <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                        <!-- Content -->
+                        <h4 class="text-uppercase fw-bold mb-4">
+                            <i class="fas fa-gem me-3" id="fticon"></i>PRIME FITNESS
+                        </h4>
+                        <p> 
+                            Unlock your potential at PRIME Fitness! Expert trainers, state-of-the-art equipment, and dynamic group classes create an unparalleled fitness experience. Join now and discover a stronger, healthier and happier you!
+                        </p>
+                    </div>
+                    <!-- Grid column -->
+                    <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                        <!---map--> 
+                        <iframe class="googlemap" src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d115805.00247873012!2d67.02326233204872!3d24.901176620098063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1saptech!5e0!3m2!1sen!2s!4v1740496190732!5m2!1sen!2s" width="auto" height="220px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    
+                    <!-- Grid column -->
+                    <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                        <!-- Links -->
+                        <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+                        <p><i class="fas fa-home me-3" id="fticon1"></i> Pakistan, shahrah-e-faisal, Karachi</p>
+                        <p>
+                            <i class="fas fa-envelope me-3" id="fticon1"></i>
+                            info@primefitness.com
+                        </p>
+                        <p><i class="fas fa-phone me-3" id="fticon1"></i> +92 321 4365879</p>
+                        <p><i class="fas fa-print me-3" id="fticon1"></i> +92 398 7654329</p>
+                    </div>
+                    <!-- Grid column -->
+                </div>
+                <!-- Grid row -->
+            </div>
+        </section>
+        <!-- Section: Links  -->
+        
+        <!-- Copyright -->
+        <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+            © 2025 Copyright:
+            <a class="text-reset fw-bold" href="#">PrimeFitness All right reserved.</a>
+        </div>
+        <!-- Copyright -->
+    </footer>
+
+    <!-- JavaScript for interactions -->
+    <script>
+        // Toggle between monthly and annual pricing
+        document.getElementById('monthlyLabel').addEventListener('click', function() {
+            this.classList.add('active');
+            document.getElementById('annualLabel').classList.remove('active');
+            
+            const monthlyPrices = document.querySelectorAll('.monthly-price');
+            const annualPrices = document.querySelectorAll('.annual-price');
+            
+            monthlyPrices.forEach(price => price.style.display = 'block');
+            annualPrices.forEach(price => price.style.display = 'none');
+        });
+        
+        document.getElementById('annualLabel').addEventListener('click', function() {
+            this.classList.add('active');
+            document.getElementById('monthlyLabel').classList.remove('active');
+            
+            const monthlyPrices = document.querySelectorAll('.monthly-price');
+            const annualPrices = document.querySelectorAll('.annual-price');
+            
+            monthlyPrices.forEach(price => price.style.display = 'none');
+            annualPrices.forEach(price => price.style.display = 'block');
+        });
+        
+        // FAQ accordion
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', function() {
+                const answer = this.nextElementSibling;
+                if (answer.style.display === 'block') {
+                    answer.style.display = 'none';
+                    this.querySelector('span').textContent = '+';
+                } else {
+                    answer.style.display = 'block';
+                    this.querySelector('span').textContent = '-';
+                }
+            });
+        });
+        
+        // Animation for scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const animateElements = document.querySelectorAll('.animate-on-scroll');
+            
+            function checkScroll() {
+                animateElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = 150;
+                    
+                    if (elementTop < window.innerHeight - elementVisible) {
+                        element.classList.add('visible');
+                    }
+                });
+            }
+            
+            // Run on load
+            checkScroll();
+            
+            // Run on scroll
+            window.addEventListener('scroll', checkScroll);
+        });
+        
+        // Hover animations for pricing cards
+        const pricingCards = document.querySelectorAll('.pricing-card:not(.featured)');
+        const featuredCard = document.querySelector('.pricing-card.featured');
+        const featureCards = document.querySelectorAll('.feature-card');
+        const ctaButtons = document.querySelectorAll('.cta-button:not(.featured)');
+        const featuredButton = document.querySelector('.cta-button.featured');
+        
+        // Navigation hover effect
+        const navLinks = document.querySelectorAll('nav a');
+        navLinks.forEach(link => {
+            if (!link.classList.contains('active')) {
+                link.addEventListener('mouseenter', function() {
+                    this.style.color = 'darkcyan';
+                });
+                
+                link.addEventListener('mouseleave', function() {
+                    this.style.color = '';
+                });
+            }
+        });
+    </script>
+</body>
+</html>

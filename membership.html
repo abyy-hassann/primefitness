@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cycling</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" /><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+</head>
+<style>
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    .navbar-expand-lg{
+    top: 0;
+    position: sticky;
+    z-index: 1000;
+
+   }
+ 
+  .navbar-expand-lg ::before{
+    scroll-behavior: smooth;
+  }
+  .carousel-item img{
+    filter: contrast( 150% );
+  }
+
+  h1 span{
+    color: darkcyan;
+     
+  } #fticon{
+          font-size: 30px;
+        }
+        #fticon1{
+          font-size: 20px;
+        }
+
+  ul a {
+    color: black;
+  }
+  .nav-link :hover{
+        color: darkcyan;
+       }
+       .card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        /* Fade-in animation styles */
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  .fade-in {
+    opacity: 0;
+    animation: fadeIn 1s ease-in-out forwards;
+  }
+  
+  .delay-100 { animation-delay: 0.1s; }
+  .delay-200 { animation-delay: 0.2s; }
+  .delay-300 { animation-delay: 0.3s; }
+  .delay-400 { animation-delay: 0.4s; }
+  .delay-500 { animation-delay: 0.5s; }
+        /* Animation styles */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes fadeInScale {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 1s ease forwards;
+        }
+        
+        .fade-in-up {
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards;
+        }
+        
+        .fade-in-scale {
+            opacity: 0;
+            animation: fadeInScale 1s ease forwards;
+        }
+        
+        .animate-on-scroll {
+            opacity: 0;
+            transition: opacity 0.8s ease, transform 0.8s ease;
+            transform: translateY(20px);
+        }
+        
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+</style>
+<body>
+
+  <!-----navbar---->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid bg-dark">
+      
+      <a class="navbar-brand" href="home.html">
+        <img src="img/logo.jpg.png" alt="" width="300" height="50" class="d-inline-block align-text-top">
+        
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div style="color: darkcyan; margin-left: 250px;" class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+          <li class="nav-item "  >
+            <a class="nav-link " aria-current="page" href="home.html"><b>Home</b></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="about.html"><b>About us</b></a>
+          </li>
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" style=" border-radius: 13%;">
+             <b> Categories </b>
+            </a>
+            <ul class="dropdown-menu " aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="cycling.html">Cycling</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="swimming.html">Swimming</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="sports & fitness .html">Sports & Fitness</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="group.exercise.html">Group Exercise</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="membership.html">Membership</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="saloonandspa.html">Saloon & Spa</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="prime.gallery.html"><b>Gallery</b></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="faq.html"><b>FAQ's</b></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="pricing.html"><b>Prime</b></a>
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+ 
+
+  <!----slider--->
+
+<div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://plus.unsplash.com/premium_photo-1682089264830-c0f9d98748b4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bWVtYmVyc2hpcHxlbnwwfHwwfHx8MA%3D%3D" class="d-block w-100" height="400px" alt="...">
+        <div style=" margin : 0 0 5% ;" class="carousel-caption d-none d-md-block">
+            
+          <h5>"Empowering  <span> You<a href="form.html" style="text-decoration: none; color: darkcyan; "> </span>To Be Your Best"</a></h5>
+          <h5  style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: x-large;">Get<b>Membership</b></h5>
+         
+         <a class="btn btn-light fade-in-up" href="Enquiry.html" style="animation-delay: 0.7s;">Start Your Journey</a>
+        </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+<!----card--->
+
+<div class="container mt-5">
+  <div class="row">
+      <!-- Card 1 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card">
+              <img src="https://media.istockphoto.com/id/2165049521/photo/time-management-concept-businessman-manages-time-for-effective-work-calendar-on-the-virtual.webp?a=1&b=1&s=612x612&w=0&k=20&c=XA6EZBayaVhc0gbQIuwUHuor-7SHi5oxT6Lpb3aAwN0=" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Monthly Membership</h5>
+                  <p class="card-text"> A recurring membership that automatically renews every month, providing ongoing access to benefits and services</p>
+                  
+              </div>
+          </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card">
+              <img src="https://media.istockphoto.com/id/2162916023/photo/new-year-2025-goals-plans-and-action-ideas-2025-goals-in-the-concept-of-success-celebration.jpg?s=612x612&w=0&k=20&c=fIbkfwRKVaPQN0UXKGwYM1YZGgb1eVHKiO_nTi_qYSU=" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Annual Membership</h5>
+                  <p class="card-text"> Annual Membership is a one-time payment membership that lasts for a full year, typically 12 months</p>
+                  
+              </div>
+          </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card">
+              <img src="https://media.istockphoto.com/id/1466353453/photo/management-responsible-for-quality-control-iso-certification-product-quality-guarantee.webp?a=1&b=1&s=612x612&w=0&k=20&c=rH2BmeuSizl4TNgbTz0C-5F0NY31wOXPFkYTJYqcm7k=" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Premium Membership</h5>
+                  <p class="card-text">Premium Membership is a high-tier membership offering exclusive benefits, priority access, and additional perks.</p>
+                  
+              </div>
+          </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card">
+              <img src="https://media.istockphoto.com/id/2187435704/photo/hipster-asian-female-working-at-city-little-green-home-office.jpg?s=612x612&w=0&k=20&c=N1-GSD6UTSYivRYr6ZKRidrqxDhz-AtLamUfOt7Jlzs=" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Basic Membership </h5>
+                  <p class="card-text">Basic Membership is a standard membership offering essential benefits and access to core services at an affordable price.</p>
+                  
+              </div>
+          </div>
+      </div>
+      
+  </div>
+</div>
+
+<div class="container mt-5">
+  <div class="row">
+      <!-- Card 5 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card">
+              <img src="https://plus.unsplash.com/premium_photo-1679635696822-a798f78ee307?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fFNlbmlvciUyME1lbWJlcnNoaXAlMjBneW18ZW58MHx8MHx8fDA%3D" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Senior Membership </h5>
+                  <p class="card-text">  Senior Membership is a discounted membership designed for older adults, typically offering exclusive benefits and rates.</p>
+                  
+              </div>
+          </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card">
+              <img src="https://media.istockphoto.com/id/1418217018/photo/smiling-female-boss-leader-shaking-hand-of-new-team-member-recruiting-him-for-job-on-staff.webp?a=1&b=1&s=612x612&w=0&k=20&c=Vz5shKkDODJAWeWtNtc3eP-HRUgAa2K01UEEQ7NwAcI=" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Lifetime Membership</h5>
+                  <p class="card-text">Lifetime Membership is a one-time payment membership that provides unlimited access to benefits and services for the member's entire lifetime.</p>
+                  
+              </div>
+          </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card">
+              <img src="https://media.istockphoto.com/id/1413633369/photo/mobile-jigsaw-puzzle-pieces-business-cooperation-concept-teamwork-and-cooperation-businessmen.webp?a=1&b=1&s=612x612&w=0&k=20&c=8qh5_dM2hqzCVLsU3vXCssED0k1R75a8ABbZDRVPI6E=" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Corporate Membership</h5>
+                  <p class="card-text">Corporate Membership is a membership plan designed for companies and their employees, offering discounted rates and exclusive benefits.</p>
+                 
+              </div>
+          </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="col-12 col-sm-6 col-md-3">
+          <div class="card">
+              <img src="https://plus.unsplash.com/premium_photo-1708030157470-8580395c9766?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fFRyaWFsJTIwTWVtYmVyc2hpcCUyMGluJTIwb25lJTIwbGluZXxlbnwwfHwwfHx8MA%3D%3D" class="card-img" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Trial Membership</h5>
+                  <p class="card-text">Trial Membership is a temporary membership that allows new members to try out facilities, services, and benefits for a limited time.</p>
+                 
+              </div>
+          </div>
+      </div>
+      
+  </div>
+</div>
+
+
+
+
+
+<!-- Footer -->
+<footer class="text-center text-lg-start bg-body-tertiary text-muted bg-light mt-3">
+  <!-- Section: Social media -->
+  <section class="d-flex justify-content-center  p-3 border-bottom">
+    
+    <!-- Left -->
+
+    <!-- Right -->
+    <div>
+      <a href="https://www.facebook.com/" class="me-4 text-reset">
+        <i class="fab fa-facebook-f" id="fticon"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-twitter" id="fticon"></i>
+      </a>
+      <a href="https://www.google.com/" class="me-4 text-reset">
+        <i class="fab fa-google" id="fticon"></i>
+      </a>
+      <a href="https://www.instagram.com/" class="me-4 text-reset">
+        <i class="fab fa-instagram" id="fticon"></i>
+      </a>
+      <a href="https://pk.linkedin.com/" class="me-4 text-reset">
+        <i class="fab fa-linkedin" id="fticon"></i>
+      </a>
+     
+    </div>
+      <!-- Right -->
+    </section>
+    <!-- Section: Social media -->
+  
+    <!-- Section: Links  -->
+    <section class="">
+      <div class="container text-center text-md-start mt-5">
+        <!-- Grid row -->
+        <div class="row mt-3">
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!-- Content -->
+            <h4 class="text-uppercase fw-bold mb-4">
+              <i class="fas fa-gem me-3" id="fticon"></i>PRIME FITNESS
+            </h4>
+            <p> 
+              Unlock your potential at PRIME Fitness! Expert trainers, state-of-the-art equipment, and dynamic group classes create an unparalleled fitness experience. Join now and discover a stronger, healthier and happier you!
+            </p>
+          </div>
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!---map--> 
+                <iframe class="googlemap " src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d115805.00247873012!2d67.02326233204872!3d24.901176620098063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1saptech!5e0!3m2!1sen!2s!4v1740496190732!5m2!1sen!2s sty"   width="auto" height="220px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+  
+  
+          <!-- Grid column -->
+          <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+            <p><i class="fas fa-home me-3" id="fticon1"></i> Pakistan, shahrah-e-faisal, Karachi</p>
+            <p>
+              <i class="fas fa-envelope me-3" id="fticon1"></i>
+              <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="db8ba9b2b6bebdb2afb5bea8a89bbcb6bab2b7f5b8b4b6">[email&#160;protected]</a>
+            </p>
+            <p><i class="fas fa-phone me-3" id="fticon1"></i> +92 321 4365879</p>
+            <p><i class="fas fa-print me-3" id="fticon1"></i> +92 398 7654329</p>
+          </div>
+          <!-- Grid column -->
+        </div>
+        <!-- Grid row -->
+      </div>
+    </section>
+    <!-- Section: Links  -->
+  
+    <!-- Copyright -->
+    <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+      © 2025 Copyright:
+      <a class="text-reset fw-bold" href="https://mdbootstrap.com/">PrimeFitness All right reserved.</a>
+    </div>
+    <!-- Copyright -->
+  </footer>
+  <!-- Footer -->
+
+
+
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // Add animation classes to main elements
+    const navbar = document.querySelector('.navbar');
+    const carousel = document.querySelector('.carousel');
+    const stayFocused = document.querySelector('div[style="margin-top: 5%;"]');
+    const footer = document.querySelector('footer');
+    
+    // Add initial animation classes
+    navbar.classList.add('fade-in');
+    carousel.classList.add('fade-in');
+    carousel.style.animationDelay = '0.2s';
+    
+    if (stayFocused) {
+      stayFocused.classList.add('fade-in-up');
+      stayFocused.style.animationDelay = '0.4s';
+    }
+    
+    // Add animation classes to card rows
+    const cardRows = document.querySelectorAll('.container .row');
+    cardRows.forEach((row, index) => {
+      row.classList.add('animate-on-scroll');
+    });
+    
+    // Add hover effect to cards
+    const cards = document.querySelectorAll('.card');
+    cards.forEach(card => {
+      card.classList.add('card-hover');
+    });
+    
+    // Function to check if element is in viewport and animate
+    function checkScroll() {
+      const animateElements = document.querySelectorAll('.animate-on-scroll');
+      
+      animateElements.forEach(element => {
+        const elementTop = element.getBoundingClientRect().top;
+        const elementVisible = 150;
+        
+        if (elementTop < window.innerHeight - elementVisible) {
+          element.classList.add('visible');
+        }
+      });
+    }
+    
+    // Run on load
+    checkScroll();
+    
+    // Run on scroll
+    window.addEventListener('scroll', checkScroll);
+  });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</body>
+
+</html>
+
+ 
